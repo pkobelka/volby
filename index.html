@@ -2859,6 +2859,128 @@ function vxSave(){
     vxOpen(rok);vxMsg(t);
   }).catch(function(e){vxMsg("⚠️ "+esc(e&&e.message?e.message:String(e)));});
 }
+/* ---- Vedení obce 2026–2030 vložené z webu obce -----------------------
+   Na webu obce označit kontakty (Ctrl+A / Ctrl+C) a vložit. Hledá řádky se
+   slovem starosta / místostarosta (i -ka), jméno bere přednostně ze zvolených
+   2026, jinak řádek, který vypadá jako jméno (nad / na / pod řádkem funkce).
+   Telefon a e-mail = první v bloku toho člověka. */
+var VD_NE=/telefon|e-?mail|funkce|mobil|obecni|mestsky|urad|zastupitel|kontakt|adresa|ucetni|tajemn|uredni|hodiny|starost/;
+function vdBezKont(l){return String(l||"").replace(new RegExp(VD_MAIL.source,"g")," ").replace(/(www\.|https?:\/\/)\S+/gi," ");}
+function vdRole(l){
+  var f=fold(vdBezKont(l));if(f.length>140)return "";
+  if(/m[i]?stostarost|zastup(ce|kyne) starost/.test(f))return "mistostarosta";
+  if(/(^|[^a-z])starost(a|ka|ky|y|ove)?([^a-z]|$)/.test(f)&&!/starostov|starostu|starostou|starostovi|starostkou/.test(f))return "starosta";
+  return "";
+}
+function vdJmeno(l){
+  var s=String(l||"").replace(/^[\s•·\-–*\d.)]+/,"").replace(/\s+/g," ").trim();
+  if(!s||s.length>60||/[\d@:]/.test(s)||VD_NE.test(fold(s)))return "";
+  var w=s.split(" ").filter(function(t){return t.indexOf(".")<0&&!/^(ph|ing|mgr|bc|mudr|judr|phdr|rndr|dis|csc|mba)$/i.test(t.replace(/[.,]/g,""));});
+  if(w.length<2||w.length>4)return "";
+  return w.every(function(t){return /^[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ][a-záčďéěíňóřšťúůýž\-]+,?$/.test(t);})?s.replace(/,$/,""):"";
+}
+function vdZvolen(o,l){
+  var f=" "+fold(l).replace(/[^a-z]+/g," ")+" ";
+  return zvoleniV(o,"2026").filter(function(z){var t=jmTok(z.jmeno);return t.length&&t.every(function(x){return f.indexOf(" "+x+" ")>=0;});})[0]||null;
+}
+var VD_TEL=/(\+?\s?420[\s ]*)?\b\d{3}[\s ]?\d{3}[\s ]?\d{3}\b/;
+var VD_MAIL=/[A-Za-z0-9._%+\-]+@[A-Za-z0-9\-]+(\.[A-Za-z0-9\-]+)+/;
+function parseVedeni(o,text){
+  var L=String(text||"").split(/\r?\n/).map(function(x){return x.replace(/ /g," ").trim();}).filter(Boolean);
+  var kotvy=[];
+  L.forEach(function(l,i){var r=vdRole(l);if(r)kotvy.push({i:i,role:r});});
+  kotvy.forEach(function(k){
+    var l=L[k.i], z=vdZvolen(o,l), j="";
+    // jméno na stejném řádku ("Starosta: Jan Novák", "Jan Novák – starosta")
+    if(!z){var zb=vdBezKont(l).replace(new RegExp(VD_TEL.source,"g")," ").replace(/m[ií]stostarost[a-z]*|starost[a-z]*|zástup(ce|kyně)|funkce|uvolněn[a-ý]*|neuvolněn[a-ý]*|\bobce\b|města|městyse|[:–—\-|,;()]/gi," ");j=vdJmeno(zb.replace(/\btel\b\.?|\be-?mail\b/gi,""));}
+    var start=k.i;
+    if(!z&&!j){ // nad řádkem funkce (do 2 řádků), pak pod ním
+      for(var d=1;d<=2&&!z&&!j;d++){var p=L[k.i-d];if(p==null||vdRole(p))break;z=vdZvolen(o,p);j=z?"":vdJmeno(p);if(z||j)start=k.i-d;}
+      for(d=1;d<=2&&!z&&!j;d++){var q=L[k.i+d];if(q==null||vdRole(q))break;z=vdZvolen(o,q);j=z?"":vdJmeno(q);}
+    }
+    k.zvol=z;k.jmeno=z?z.jmeno:j;k.start=start;
+  });
+  kotvy.forEach(function(k,n){
+    var dalsi=kotvy[n+1], end=Math.min(L.length,k.start+7);
+    if(dalsi)end=Math.min(end,dalsi.start);
+    for(var i=k.start;i<end;i++){
+      if(i>k.i&&vdJmeno(L[i])&&!vdZvolen(o,L[i])&&i>k.i+1)break; // začal další člověk
+      var t=L[i].match(VD_TEL), m=L[i].match(VD_MAIL);
+      if(t&&!k.tel)k.tel=t[0].replace(/\s+/g," ").trim();
+      if(m&&!k.email)k.email=m[0];
+    }
+  });
+  var out={starosta:[],mistostarosta:[]};
+  kotvy.forEach(function(k){
+    if(!k.jmeno)return;
+    var arr=out[k.role];
+    if(arr.some(function(x){return fold(x.jmeno)===fold(k.jmeno);}))return;
+    if(k.role==="starosta"&&arr.length)return;
+    arr.push(k);
+  });
+  // stejný člověk nemůže být starosta i místostarosta (např. "zástupce starosty")
+  out.mistostarosta=out.mistostarosta.filter(function(x){return !out.starosta.some(function(s){return fold(s.jmeno)===fold(x.jmeno);});});
+  return out;
+}
+function openVedeniEditor(){
+  var o=_CUR;
+  var mb=document.getElementById("mbody");
+  mb.innerHTML="<h2>📋 Vedení 2026–2030 z webu — "+esc(o.nazev)+"</h2>"+
+    "<div class='hint' style='margin-top:8px'>Na webu obce otevři stránku s kontakty / obecním úřadem, dej <b>Ctrl+A</b>, <b>Ctrl+C</b> a vlož sem. "+
+    "Apka najde starostu a místostarostu (jméno, telefon, e-mail) a porovná je se zvolenými 2026. Před uložením vše uvidíš.</div>"+
+    (o.web?"<div class='r'><b>Web obce</b><span><a href='"+esc(/^https?:/i.test(o.web)?o.web:"https://"+o.web)+"' target='_blank' rel='noopener'>"+esc(o.web)+"</a></span></div>":"")+
+    "<div class='r' style='display:block;margin-top:8px'><textarea id='vd_text' rows='8' style='width:100%;box-sizing:border-box' placeholder='vlož zkopírovaný text z webu obce…'></textarea></div>"+
+    "<div class='mtools'><button class='btn' id='vd_nacti'>Načíst vložený text</button><button class='btn ghost' id='vd_back'>← Zpět</button></div>"+
+    "<div id='vd_nahled'></div><div class='msg' id='mmsg'></div>";
+  document.getElementById("vd_back").addEventListener("click",function(){renderModal();});
+  var ta=document.getElementById("vd_text");
+  ta.addEventListener("paste",function(){setTimeout(vdNahled,0);});
+  document.getElementById("vd_nacti").addEventListener("click",vdNahled);
+  ta.focus();
+  function vdNahled(){
+    var r=parseVedeni(o,ta.value), nah=document.getElementById("vd_nahled"), msg=document.getElementById("mmsg");
+    msg.textContent="";
+    var maZv=zvoleniV(o,"2026").length;
+    var radky=[];
+    r.starosta.forEach(function(k){radky.push({f:"starosta",k:k});});
+    r.mistostarosta.forEach(function(k){radky.push({f:"mistostarosta",k:k});});
+    if(!radky.length){nah.innerHTML="<div class='zamwarn'>⚠️ V textu jsem nenašel starostu ani místostarostu. Zkopíruj stránku, kde je u jména napsaná funkce.</div>";return;}
+    var cell=function(f,i,cls,v){return "<input class='"+cls+"' data-i='"+i+"' value=\""+esc(v||"")+"\" style='width:100%;min-width:90px;font-size:.85rem'>";};
+    nah.innerHTML="<div class='sekce'>Náhled</div><div style='overflow:auto'><table style='width:100%;border-collapse:collapse;font-size:.85rem'>"+
+      "<tr style='text-align:left;border-bottom:2px solid #ddd'><th></th><th style='padding:4px'>Funkce</th><th style='padding:4px'>Jméno</th><th style='padding:4px'>Telefon</th><th style='padding:4px'>E-mail</th></tr>"+
+      radky.map(function(x,i){
+        var k=x.k, stav=!maZv?"<span style='color:#999'>výsledky 2026 nejsou</span>":k.zvol?"<span style='color:#2f6b3c'>✔ zvolen 2026</span>":"<span style='color:#b5453a'>⚠️ není mezi zvolenými 2026 – je web aktuální?</span>";
+        var ted=o[x.f+"_2026"];
+        return "<tr style='border-bottom:1px solid #eee;vertical-align:top'><td style='padding:4px'><input type='checkbox' class='vdChk' data-i='"+i+"' checked></td>"+
+          "<td style='padding:4px'>"+(x.f==="starosta"?"Starosta":"Místostarosta")+"</td>"+
+          "<td style='padding:4px'>"+cell(x.f,i,"vdJm",k.jmeno)+"<div style='font-size:.75rem'>"+stav+(ted?" · <span style='color:#999'>teď: "+esc(ted)+"</span>":"")+"</div></td>"+
+          "<td style='padding:4px'>"+cell(x.f,i,"vdTel",k.tel)+"</td><td style='padding:4px'>"+cell(x.f,i,"vdMail",k.email)+"</td></tr>";
+      }).join("")+"</table></div>"+
+      "<div class='hint'>Jména, telefony i e-maily jde před uložením opravit. Uloží se jen zaškrtnuté; přepíše vedení 2026–2030 té funkce.</div>"+
+      "<div class='mtools'><button class='btn' id='vd_save'>💾 Uložit vedení 2026–2030</button></div>";
+    document.getElementById("vd_save").addEventListener("click",function(){
+      var g=function(c,i){var e=nah.querySelector("."+c+"[data-i='"+i+"']");return e?e.value.trim():"";};
+      var vyb={starosta:[],mistostarosta:[]};
+      radky.forEach(function(x,i){
+        var ch=nah.querySelector(".vdChk[data-i='"+i+"']");
+        if(ch&&ch.checked&&g("vdJm",i))vyb[x.f].push({jmeno:g("vdJm",i),tel:g("vdTel",i),email:g("vdMail",i)});
+      });
+      var u={}, n=0;
+      ["starosta","mistostarosta"].forEach(function(f){
+        var a=vyb[f];if(!a.length)return;
+        u[f+"_2026"]=a.map(function(x){return x.jmeno;}).join(", ");
+        u[f+"_2026_tel"]=a.map(function(x){return x.tel;}).filter(Boolean)[0]||"";
+        u[f+"_2026_email"]=a.map(function(x){return x.email;}).filter(Boolean)[0]||"";
+        n+=a.length;
+      });
+      if(!n){msg.textContent="Nic není zaškrtnuté.";return;}
+      u.vedeni_2026_zdroj="web obce";u.upravil=_USER.email;u.upravil_ts=Date.now();
+      msg.textContent="Ukládám…";
+      FDB.ref("volby_obce/"+o.kod).update(u).then(function(){Object.assign(o,u);renderModal();})
+        .catch(function(e){msg.textContent="⚠️ "+(e&&e.message?e.message:e);});
+    });
+  }
+}
 function renderModal(){
   var o=_CUR;var z22=o.zastupitelstvo||[], z26=o.zastupitelstvo_2026||[];
   var head="<h2>"+hl(o.nazev,_Q)+"</h2><div class='mbadges'>"+badgesHTML(o)+"</div>";
@@ -2902,7 +3024,7 @@ function renderModal(){
       ((o.kanal==="jiny"||o.kanal==="obec")&&o.kanal_osoba?"<br><span style='font-size:.85rem;color:#555'>oprávněná osoba: "+esc(o.kanal_osoba)+"</span>":"")+
       " <span class='secedit' data-sec='provozovatel' title='Upravit'>✏️</span></span></div>"+
       det("💧 Ceny vody","<span id='cenySum'>"+esc(cenaSouhrn(o.kod))+"</span>","<div id='cenyBox'>"+cenyDetailHTML(o.kod)+"</div>",false)+
-      "<div class='sekce'>Vedení obce <span class='obd'>· období 2026–2030</span></div>"+
+      "<div class='sekce'>Vedení obce <span class='obd'>· období 2026–2030</span> <span class='secedit' data-sec='vedeni' title='Vložit kontakty zkopírované z webu obce' style='font-size:.8rem;cursor:pointer'>📋 Vložit z webu obce</span></div>"+
       det("Starosta 2026–2030",o.starosta_2026?pz(o.starosta_2026)+zrusBtn("starosta"):zustavaBtn(o,"starosta"),viewRow("Telefon",o.starosta_2026_tel,"tel")+viewRow("E-mail",o.starosta_2026_email,"email"),!!o.starosta_2026)+
       det("Místostarosta 2026–2030",o.mistostarosta_2026?pz(o.mistostarosta_2026)+zrusBtn("mistostarosta")+" "+vyberZvol(o,"mistostarosta","",o.mistostarosta_2026+","+(o.starosta_2026||"")):zustavaBtn(o,"mistostarosta"),viewRow("Telefon",o.mistostarosta_2026_tel,"tel")+viewRow("E-mail",o.mistostarosta_2026_email,"email"),false)+
       "<div class='sekce'>Kontakty <span class='obd'>· období 2022–2026</span></div>"+
@@ -2966,7 +3088,7 @@ function renderModal(){
     (o.kandidatky_zdroj?" | kandidátky 2026: "+esc(o.kandidatky_zdroj)+(o.kandidatky_ts?" ("+new Date(o.kandidatky_ts).toLocaleDateString("cs")+")":""):"")+"</div>";
   document.getElementById("mbody").innerHTML=body;
   Array.prototype.forEach.call(document.querySelectorAll("#mbody .cal"),function(el){el.addEventListener("click",function(e){e.stopPropagation();icsFromEl(el);});});
-  Array.prototype.forEach.call(document.querySelectorAll("#mbody .secedit"),function(el){el.addEventListener("click",function(e){e.preventDefault();e.stopPropagation();var s=el.getAttribute("data-sec");if(s==="provozovatel"){_EDIT=true;renderModal();var pf=document.getElementById("e_provozovatel")||document.getElementById("e_kanal");if(pf){pf.focus();pf.scrollIntoView({block:"center"});}return;}if(s==="poznamky")openPoznEditor();else if(s==="navstevy")openNavEditor();else if(s==="programy")openProgramEditor();else if(s==="vysledky")openVysledkyEditor("2022");else if(s==="vysledky26")openVysledkyEditor("2026");});});
+  Array.prototype.forEach.call(document.querySelectorAll("#mbody .secedit"),function(el){el.addEventListener("click",function(e){e.preventDefault();e.stopPropagation();var s=el.getAttribute("data-sec");if(s==="provozovatel"){_EDIT=true;renderModal();var pf=document.getElementById("e_provozovatel")||document.getElementById("e_kanal");if(pf){pf.focus();pf.scrollIntoView({block:"center"});}return;}if(s==="poznamky")openPoznEditor();else if(s==="navstevy")openNavEditor();else if(s==="programy")openProgramEditor();else if(s==="vysledky")openVysledkyEditor("2022");else if(s==="vysledky26")openVysledkyEditor("2026");else if(s==="vedeni")openVedeniEditor();});});
   if(!_EDIT){pgNavazSoubory(o);pzNavaz(o);cenyNavaz(o);
     Array.prototype.forEach.call(document.querySelectorAll("#mbody .zustBtn"),function(b){b.addEventListener("click",function(e){e.preventDefault();e.stopPropagation();
       zustavaUloz(o,b.getAttribute("data-f"));});});
@@ -4860,7 +4982,7 @@ document.getElementById("acBtn").addEventListener("click",acOpen);
 document.getElementById("acFile").addEventListener("change",onAcFile);
 document.getElementById("kandFile").addEventListener("change",onKandFile);
 document.getElementById("importFile").addEventListener("change",onImportFiles);
-var VERZE="2026-11-11 · v83";
+var VERZE="2026-12-07 · v84";
 try{document.getElementById("verze").textContent="verze "+VERZE;}catch(e){}
 </script>
 </body></html>

@@ -1,6 +1,11 @@
 # Kde jsme skončili (12. 10. 2026, verze v45)
 
 ## Hotové a nasazené v `main`
+- **Vedení 2026–2030 z webu obce** (v84): v detailu obce u sekce Vedení obce
+  odkaz 📋 Vložit z webu obce – vložit text stránky (Ctrl+A/Ctrl+C), apka najde
+  starostu / místostarostu (i -ka, „zástupce starosty“), telefon, e-mail; jméno
+  bere přednostně ze zvolených 2026 a ukáže ✔ / ⚠️. Náhled s opravou, uloží
+  `starosta_2026(_tel,_email)`, `mistostarosta_2026(...)`, `vedeni_2026_zdroj`.
 - **Objem fakturace** (v79): ve `volby_ceny/<kod>/<rok>` pole `m_vf_dom`, `m_vf_ost`,
   `m_vo_dom`, `m_vo_ost`, `m_predana`, `m_cisteni` (m³/rok, jen vlastní, ze svazku se
   nepřebírá). Tooltip (poslední rok s objemem), detail obce (tabulka + formulář),
