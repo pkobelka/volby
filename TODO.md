@@ -125,7 +125,11 @@
 2. ~~Hromadné výsledky za okres~~ – hotové v v44 (📊 Výsledky voleb). Ověřit na ostrém XML
    Ověřeno 12. 10. 2026 na ostrém XML 2026 (načteno a uloženo). Adresa:
    `https://volby.gov.cz/appdata/kv2026/20261009/odata/okresy/vysledky_obce_okres_CZ0533.xml`
-3. Ověřit, jestli prohlížeč pustí stahování přímo z volby.gov.cz (CORS).
+3. ~~Ověřit CORS~~ – 🌐 Stáhnout přímo z volby.gov.cz v prohlížeči funguje (ověřeno 12/2026).
+   Obce mimo okres Svitavy jsou v souborech jiných okresů – nahrát každý zvlášť
+   (ukládá se jen obce ze souboru): Blansko `CZ0641` (Velké Opatovice, Roubanina),
+   Ústí nad Orlicí `CZ0534` (Krasíkov, České Heřmanice), Prostějov `CZ0713` (Kladky).
+   Výsledky 2026 nahrány za všech 5 okresních souborů (12/2026).
 
 ## Poznámky k datům
 - Změny v `hranice.json` se do Firebase dostanou importem kontaktů nebo tlačítkem
