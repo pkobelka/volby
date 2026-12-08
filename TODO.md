@@ -1,6 +1,15 @@
 # Kde jsme skončili (12. 10. 2026, verze v45)
 
 ## Hotové a nasazené v `main`
+- **Starostové z RISY** (v84, jen správce): tlačítko 🏛️ Starostové z RISY. risy.cz
+  (Regionální informační servis MMR) má u obce starostu + tel. + e-mail, bez místostarosty
+  a bez data aktualizace; nemá CORS, proto `scripts/risy_starostove.py` stáhne vše do
+  `risy_starostove.json` (obce z hranice.json). Obnova: workflow „Starostové z RISY“
+  (Actions → Run workflow, uloží do main a nasadí). V náhledu se jméno porovná se
+  zvolenými 2026: kdo mezi nimi je → návrh na `starosta_2026` (znění ze zvolených,
+  tel./e-mail jen do prázdných, `starosta_2026_zdroj`); kdo není → na RISY starý údaj.
+  Stav 8. 12. 2026: RISY má u 116 ze 120 obcí stejné jméno jako 2022, po volbách ještě
+  neaktualizováno.
 - **Objem fakturace** (v79): ve `volby_ceny/<kod>/<rok>` pole `m_vf_dom`, `m_vf_ost`,
   `m_vo_dom`, `m_vo_ost`, `m_predana`, `m_cisteni` (m³/rok, jen vlastní, ze svazku se
   nepřebírá). Tooltip (poslední rok s objemem), detail obce (tabulka + formulář),

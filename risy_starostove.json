@@ -1,0 +1,732 @@
+{
+ "zdroj": "risy.cz",
+ "stazeno": "2026-12-08",
+ "obce": {
+  "572632": {
+   "nazev": "Borušov",
+   "starosta": "Lenka Šedá",
+   "tel": "724 183 461",
+   "email": "obec@borusov.cz"
+  },
+  "577987": {
+   "nazev": "Dlouhá Loučka",
+   "starosta": "Mgr. Bc. Libor Cach",
+   "tel": "604 648 118",
+   "email": "starosta@obecdlouhaloucka.cz"
+  },
+  "572683": {
+   "nazev": "Dětřichov u Moravské Třebové",
+   "starosta": "Jan Schiller",
+   "tel": "607 020 707",
+   "email": "obec@detrichovumt.cz"
+  },
+  "578142": {
+   "nazev": "Janůvky",
+   "starosta": "Antonín Skácel",
+   "tel": "731 366 927",
+   "email": "obecjanuvky@tiscali.cz"
+  },
+  "578266": {
+   "nazev": "Koruna",
+   "starosta": "Lukáš Bartášek",
+   "tel": "739 690 346",
+   "email": "info@obec-koruna.cz"
+  },
+  "580490": {
+   "nazev": "Krasíkov",
+   "starosta": "Petr Jeřábek",
+   "tel": "465381234",
+   "email": "obec@obec-krasikov.cz"
+  },
+  "578282": {
+   "nazev": "Kunčina",
+   "starosta": "Bc. Miroslav Kubín",
+   "tel": "702 058 855",
+   "email": "miroslav.kubin@obeckuncina.cz"
+  },
+  "578274": {
+   "nazev": "Křenov",
+   "starosta": "Václav Dvořák",
+   "tel": "603 450 608",
+   "email": "obec.krenov@seznam.cz"
+  },
+  "578339": {
+   "nazev": "Linhartice",
+   "starosta": "Marcela Šípová",
+   "tel": "724 183 845",
+   "email": "starosta@linhartice.cz"
+  },
+  "578371": {
+   "nazev": "Malíkov",
+   "starosta": "Lucie Přikrylová",
+   "tel": "605 340 681",
+   "email": "info@obecmalikov.cz"
+  },
+  "578401": {
+   "nazev": "Mladějov na Moravě",
+   "starosta": "Lukáš Marek, DiS.",
+   "tel": "774 713 311",
+   "email": "lmarek.mladejov@tiscali.cz"
+  },
+  "578444": {
+   "nazev": "Moravská Třebová",
+   "starosta": "Pavel Charvát",
+   "tel": "461 353 132, 777 751 853",
+   "email": "pcharvat@mtrebova.cz"
+  },
+  "574333": {
+   "nazev": "Radkov",
+   "starosta": "Hana Gottwaldová",
+   "tel": "604 208 549",
+   "email": "obecradkov@tiscali.cz"
+  },
+  "578690": {
+   "nazev": "Rozstání",
+   "starosta": "Radka Kaštánková",
+   "tel": "724 182 939",
+   "email": "ou.rozstani@tiscali.cz"
+  },
+  "578703": {
+   "nazev": "Rudná",
+   "starosta": "Vladimír Žváček",
+   "tel": "724 158 812",
+   "email": "starosta@rudnasy.cz"
+  },
+  "578711": {
+   "nazev": "Rychnov na Moravě",
+   "starosta": "Milan Hána",
+   "tel": "733 121 966",
+   "email": "starosta@rychnovnm.cz"
+  },
+  "578789": {
+   "nazev": "Staré Město",
+   "starosta": "Jarmila Řezníčková",
+   "tel": "724 185 499",
+   "email": "starosta@stare-mesto.eu"
+  },
+  "578908": {
+   "nazev": "Třebařov",
+   "starosta": "Martin Driml",
+   "tel": "731 904 903",
+   "email": "starosta@trebarov.cz"
+  },
+  "572624": {
+   "nazev": "Útěchov",
+   "starosta": "Ladislav Šafr",
+   "tel": "461310088",
+   "email": "utechov@utechov.cz"
+  },
+  "572560": {
+   "nazev": "Banín",
+   "starosta": "Lubomír Šmerda",
+   "tel": "604 832 006",
+   "email": "starosta@banin.cz"
+  },
+  "577863": {
+   "nazev": "Brněnec",
+   "starosta": "Mgr. Blahoslav Kašpar",
+   "tel": "606 614 398",
+   "email": "starosta@brnenec.cz"
+  },
+  "572586": {
+   "nazev": "Bělá nad Svitavou",
+   "starosta": "Jiří Jílek",
+   "tel": "603 495 502",
+   "email": "starosta@obec-bela.cz"
+  },
+  "578126": {
+   "nazev": "Chrastavec",
+   "starosta": "Zdeněk Kadlec",
+   "tel": "734 489 457",
+   "email": "ou.chrastavec@email.cz"
+  },
+  "577961": {
+   "nazev": "Dětřichov u Svitav",
+   "starosta": "Tomáš Mrštný",
+   "tel": "461593140",
+   "email": "starosta.detrichov@seznam.cz"
+  },
+  "572691": {
+   "nazev": "Hradec nad Svitavou",
+   "starosta": "Kamil Pavliš",
+   "tel": "605 118 121",
+   "email": ""
+  },
+  "578304": {
+   "nazev": "Lavičné",
+   "starosta": "Jana Bártová",
+   "tel": "736 706 721",
+   "email": "obec.lavicne@seznam.cz"
+  },
+  "578398": {
+   "nazev": "Mikuleč",
+   "starosta": "Ing. Josef Dvořák",
+   "tel": "774 488 648",
+   "email": "starosta@obecmikulec.net"
+  },
+  "578487": {
+   "nazev": "Opatov",
+   "starosta": "Ing. Petr Kovář",
+   "tel": "604 241 943",
+   "email": "obecopatov@seznam.cz"
+  },
+  "572721": {
+   "nazev": "Opatovec",
+   "starosta": "Lukáš Kudrna",
+   "tel": "724 191 883",
+   "email": "starosta@opatovec.cz"
+  },
+  "578550": {
+   "nazev": "Pohledy",
+   "starosta": "Ing. Irena Primasová",
+   "tel": "602 117 840",
+   "email": "starosta.pohledy@email.cz"
+  },
+  "578657": {
+   "nazev": "Radiměř",
+   "starosta": "Roman Satrapa",
+   "tel": "736 629 417",
+   "email": "obec@obec-radimer.cz"
+  },
+  "578754": {
+   "nazev": "Sklené",
+   "starosta": "Jolana Kouřilová",
+   "tel": "461548174",
+   "email": "obu.sklene@tiscali.cz"
+  },
+  "577731": {
+   "nazev": "Svitavy",
+   "starosta": "David Šimek",
+   "tel": "461 550 300, 732 504 588",
+   "email": "simek@svitavy.cz"
+  },
+  "578860": {
+   "nazev": "Študlov",
+   "starosta": "Stanislava Ochranová",
+   "tel": "605 760 973",
+   "email": "obec.studlov@centrum.cz"
+  },
+  "577839": {
+   "nazev": "Borová",
+   "starosta": "Mgr. Lenka Tlustá",
+   "tel": "603 741 378",
+   "email": "starosta@borova.cz"
+  },
+  "578185": {
+   "nazev": "Jedlová",
+   "starosta": "Radomil Horníček",
+   "tel": "736 754 692",
+   "email": "starosta@obecjedlova.cz"
+  },
+  "578207": {
+   "nazev": "Kamenec u Poličky",
+   "starosta": "Petr Šváb",
+   "tel": "731 612 067",
+   "email": "urad@obec-kamenec.cz"
+  },
+  "578258": {
+   "nazev": "Korouhev",
+   "starosta": "Mgr. Ladislav Filipi",
+   "tel": "461728128",
+   "email": "obec.korouhev@email.cz"
+  },
+  "578291": {
+   "nazev": "Květná",
+   "starosta": "Ing. Petr Škvařil",
+   "tel": "605 246 880",
+   "email": "starosta@kvetna.cz"
+  },
+  "578479": {
+   "nazev": "Oldříš",
+   "starosta": "Michal Serafin",
+   "tel": "724 729 318",
+   "email": "starosta.oldris@email.cz"
+  },
+  "578576": {
+   "nazev": "Polička",
+   "starosta": "Jaroslav Martinů",
+   "tel": "461 723 801, 731 441 401",
+   "email": "starosta@policka.org"
+  },
+  "578584": {
+   "nazev": "Pomezí",
+   "starosta": "Mgr. Tomáš Lopour",
+   "tel": "731 612 038",
+   "email": "starosta@obecpomezi.cz"
+  },
+  "578631": {
+   "nazev": "Pustá Kamenice",
+   "starosta": "Jaroslav Sklenář, DiS.",
+   "tel": "773 655 691",
+   "email": "starosta@pustakamenice.cz"
+  },
+  "578720": {
+   "nazev": "Sádek",
+   "starosta": "Eliška Mešťanová",
+   "tel": "731 615 236",
+   "email": "obec@obecsadek.cz"
+  },
+  "578886": {
+   "nazev": "Trpín",
+   "starosta": "Ing. Josef Štaud",
+   "tel": "602 555 523",
+   "email": "starosta@trpin.cz"
+  },
+  "577944": {
+   "nazev": "Čistá",
+   "starosta": "Mgr. Petr Dřínovský",
+   "tel": "777 634 903",
+   "email": "starosta@oucista.cz"
+  },
+  "578851": {
+   "nazev": "Široký Důl",
+   "starosta": "Pavel Krejsa",
+   "tel": "734 890 165",
+   "email": "obec.sirokydul@seznam.cz"
+  },
+  "577774": {
+   "nazev": "Benátky",
+   "starosta": "Jan Rada, DiS.",
+   "tel": "731 151 868",
+   "email": "obec@obecbenatky.cz"
+  },
+  "577821": {
+   "nazev": "Bohuňovice",
+   "starosta": "Jaromír Gregor",
+   "tel": "461 618 651",
+   "email": "obec@bohunovice.net"
+  },
+  "577910": {
+   "nazev": "Budislav",
+   "starosta": "Luboš Šplíchal",
+   "tel": "461 638 115",
+   "email": "starosta@obecbudislav.cz"
+  },
+  "577936": {
+   "nazev": "Cerekvice nad Loučnou",
+   "starosta": "Ing. Josef Abraham",
+   "tel": "723 566 013",
+   "email": "starosta@cerekvice.eu"
+  },
+  "578100": {
+   "nazev": "Chotěnov",
+   "starosta": "Jitka Boštíková",
+   "tel": "464 601 777",
+   "email": "obec.chotenov@seznam.cz"
+  },
+  "572357": {
+   "nazev": "Desná",
+   "starosta": "Jaroslav Kladivo",
+   "tel": "608 043 631",
+   "email": "ou@obecdesna.cz"
+  },
+  "577995": {
+   "nazev": "Dolní Újezd",
+   "starosta": "Miloš Vrabec",
+   "tel": "736 629 804",
+   "email": "starosta@dolniujezd.cz"
+  },
+  "572365": {
+   "nazev": "Horní Újezd",
+   "starosta": "Mgr. Marie Horváthová Janoušková",
+   "tel": "602 487 200",
+   "email": "starosta@horniujezd.cz"
+  },
+  "578134": {
+   "nazev": "Janov",
+   "starosta": "Luboš Jiskra",
+   "tel": "731 616 717",
+   "email": "obec@janov-sy.cz"
+  },
+  "578347": {
+   "nazev": "Litomyšl",
+   "starosta": "Daniel Brýdl",
+   "tel": "461 653 300, 602 202 580",
+   "email": "daniel.brydl@litomysl.cz"
+  },
+  "578355": {
+   "nazev": "Lubná",
+   "starosta": "Josef Chadima",
+   "tel": "606 725 707",
+   "email": "starosta@lubna.cz"
+  },
+  "578428": {
+   "nazev": "Morašice",
+   "starosta": "Pavlína Jarešová",
+   "tel": "601 342 933",
+   "email": "starostka@morasice.cz"
+  },
+  "572608": {
+   "nazev": "Nová Sídla",
+   "starosta": "Josef Vít",
+   "tel": "734 535 591",
+   "email": "novasidla@email.cz"
+  },
+  "572373": {
+   "nazev": "Poříčí u Litomyšle",
+   "starosta": "František Bartoš",
+   "tel": "731 183 315",
+   "email": "starosta@obecporici.cz"
+  },
+  "578738": {
+   "nazev": "Sebranice",
+   "starosta": "Lenka Karalová",
+   "tel": "737 971 037",
+   "email": "starosta@sebranice.cz"
+  },
+  "578746": {
+   "nazev": "Sedliště",
+   "starosta": "Pavel Novák",
+   "tel": "724 880 007",
+   "email": "obec@sedliste.net"
+  },
+  "578819": {
+   "nazev": "Strakov",
+   "starosta": "Mgr. Jan Janypka",
+   "tel": "461639257",
+   "email": "obec@strakov.cz"
+  },
+  "578835": {
+   "nazev": "Suchá Lhota",
+   "starosta": "Lenka Drahošová",
+   "tel": "608 540 178",
+   "email": "suchalhota@lit.cz"
+  },
+  "578894": {
+   "nazev": "Trstěnice",
+   "starosta": "Bc. Roman Kmošek",
+   "tel": "736 629 801",
+   "email": "obec@trstenice.cz"
+  },
+  "572616": {
+   "nazev": "Tržek",
+   "starosta": "Ing. Iva Daťková",
+   "tel": "602 660 194",
+   "email": "starosta@trzek.cz"
+  },
+  "578941": {
+   "nazev": "Vidlatá Seč",
+   "starosta": "Jaroslav Renza",
+   "tel": "461631261",
+   "email": "vidlata.sec@worldonline.cz"
+  },
+  "580040": {
+   "nazev": "České Heřmanice",
+   "starosta": "Miloš Sobel",
+   "tel": "724 186 294",
+   "email": "starosta@ceskehermanice.cz"
+  },
+  "572233": {
+   "nazev": "Řídký",
+   "starosta": "Jan Šafránek",
+   "tel": "602 265 017",
+   "email": "info@obecridky.cz"
+  },
+  "574309": {
+   "nazev": "Bezděčí u Trnávky",
+   "starosta": "Petra Klíčová",
+   "tel": "777 629 039",
+   "email": "starosta@bezdeci-unerazka.cz"
+  },
+  "572519": {
+   "nazev": "Biskupice",
+   "starosta": "Dalibor Šebek",
+   "tel": "461 326 521",
+   "email": "biskupice@biskupice.cz"
+  },
+  "505391": {
+   "nazev": "Bělá u Jevíčka",
+   "starosta": "Petr Nárožný",
+   "tel": "777 874 573",
+   "email": "starostabelaujev@seznam.cz"
+  },
+  "577871": {
+   "nazev": "Březina",
+   "starosta": "Václav Slechan",
+   "tel": "461 321 117",
+   "email": "obec.brezina@post.cz"
+  },
+  "572250": {
+   "nazev": "Březinky",
+   "starosta": "Jiří Wolf",
+   "tel": "732 712 785",
+   "email": "obec@brezinky.cz"
+  },
+  "578096": {
+   "nazev": "Chornice",
+   "starosta": "Jiří Smékal",
+   "tel": "461327807",
+   "email": "smekal@jevicko.net"
+  },
+  "572284": {
+   "nazev": "Hartinkov",
+   "starosta": "Michal Sedláček",
+   "tel": "461326255",
+   "email": "starosta@obec-hartinkov.cz"
+  },
+  "578151": {
+   "nazev": "Jaroměřice",
+   "starosta": "Mgr. Iveta Glocová",
+   "tel": "777 163 966",
+   "email": "starosta@jaromerice.cz"
+  },
+  "578193": {
+   "nazev": "Jevíčko",
+   "starosta": "Dušan Pávek",
+   "tel": "739 096 096",
+   "email": "pavek@jevicko.cz"
+  },
+  "589594": {
+   "nazev": "Kladky",
+   "starosta": "Jiří Křeček",
+   "tel": "739 015 225",
+   "email": "obec.kladky@volny.cz"
+  },
+  "578380": {
+   "nazev": "Městečko Trnávka",
+   "starosta": "Jana Sablíková, DiS.",
+   "tel": "734 617 185",
+   "email": "starosta@mtrnavka.cz"
+  },
+  "513709": {
+   "nazev": "Roubanina",
+   "starosta": "Petr Dvořáček",
+   "tel": "724 862 149",
+   "email": "roubanina@roubanina.cz"
+  },
+  "578762": {
+   "nazev": "Slatina",
+   "starosta": "Michal Kaderka",
+   "tel": "776 854 989",
+   "email": "info@obec-slatina.cz"
+  },
+  "578975": {
+   "nazev": "Vranová Lhota",
+   "starosta": "Marie Vychodilová",
+   "tel": "731 612 035",
+   "email": "marie.vychodilova@vranovalhota.cz"
+  },
+  "572292": {
+   "nazev": "Vrážné",
+   "starosta": "Jana Hegerová",
+   "tel": "731 183 941",
+   "email": "obec@vrazne.org"
+  },
+  "578991": {
+   "nazev": "Vysoká",
+   "starosta": "Milan Křeček",
+   "tel": "704 119 914",
+   "email": "o.vysoka@seznam.cz"
+  },
+  "578959": {
+   "nazev": "Víska u Jevíčka",
+   "starosta": "Eva Toulová",
+   "tel": "776159583",
+   "email": "obecviska@gmail.com"
+  },
+  "577812": {
+   "nazev": "Bohuňov",
+   "starosta": "Ing. Zdeňka Koudelková",
+   "tel": "773 921 049",
+   "email": "starosta@obecbohunov.cz"
+  },
+  "577928": {
+   "nazev": "Bystré",
+   "starosta": "Jan Neudert",
+   "tel": "468 008 182, 777 919 461",
+   "email": "starosta@bystre.cz"
+  },
+  "577898": {
+   "nazev": "Březiny",
+   "starosta": "Martin Luňáček",
+   "tel": "773 821 661",
+   "email": "obec@breziny.net"
+  },
+  "505145": {
+   "nazev": "Březová nad Svitavou",
+   "starosta": "Karel Adámek",
+   "tel": "461 521 810",
+   "email": "starosta@brezova.cz"
+  },
+  "572730": {
+   "nazev": "Chmelík",
+   "starosta": "František Kunart",
+   "tel": "731 625 475",
+   "email": "obec.chmelik@tiscali.cz"
+  },
+  "578118": {
+   "nazev": "Chotovice",
+   "starosta": "Ing. Václav Tměj",
+   "tel": "774 882 765",
+   "email": "obec@chotovice.info"
+  },
+  "574325": {
+   "nazev": "Gruna",
+   "starosta": "Milan Křivánek",
+   "tel": "724 182 944",
+   "email": "obec.gruna@worldonline.cz"
+  },
+  "578037": {
+   "nazev": "Hartmanice",
+   "starosta": "Ing. Libor Pospíšil",
+   "tel": "604 821 985",
+   "email": "starosta@hartmanice.net"
+  },
+  "578053": {
+   "nazev": "Horky",
+   "starosta": "Josef Pechanec",
+   "tel": "775 211 428",
+   "email": "obec.horky55@gmail.com"
+  },
+  "578169": {
+   "nazev": "Jarošov",
+   "starosta": "Ing. Martin Olbrich",
+   "tel": "724 488 212",
+   "email": "obec.jarosov@tiscali.cz"
+  },
+  "572713": {
+   "nazev": "Javorník",
+   "starosta": "Bc. Josef Juřík",
+   "tel": "731 871 125",
+   "email": "jurikjosef@seznam.cz"
+  },
+  "578215": {
+   "nazev": "Kamenná Horka",
+   "starosta": "Lucie Podborská",
+   "tel": "721 658 703",
+   "email": "obec@obeckamennahorka.cz"
+  },
+  "572748": {
+   "nazev": "Karle",
+   "starosta": "Petr Nevrkla",
+   "tel": "731 655 435",
+   "email": "obec.karle@svi.cz"
+  },
+  "578231": {
+   "nazev": "Koclířov",
+   "starosta": "Jiří Tesař",
+   "tel": "775 974 252",
+   "email": "obec@koclirov.cz"
+  },
+  "572594": {
+   "nazev": "Kukle",
+   "starosta": "Vladislava Luňáčková",
+   "tel": "605 196 908",
+   "email": "obec.kukle@kukle.cz"
+  },
+  "578363": {
+   "nazev": "Makov",
+   "starosta": "neuveden",
+   "tel": "",
+   "email": "starosta@obecmakov.cz"
+  },
+  "578452": {
+   "nazev": "Nedvězí",
+   "starosta": "Ing. Pavel Mareček",
+   "tel": "725 092 509",
+   "email": "obec.nedvezi@tiscali.cz"
+  },
+  "572438": {
+   "nazev": "Nová Ves u Jarošova",
+   "starosta": "Tomáš Abraham",
+   "tel": "605 179 366",
+   "email": "ou.novavesujar@seznam.cz"
+  },
+  "580694": {
+   "nazev": "Němčice",
+   "starosta": "Ing. Josef Racek",
+   "tel": "603 717 345",
+   "email": "nemcice@uo.cz"
+  },
+  "578509": {
+   "nazev": "Osík",
+   "starosta": "Ing. Karel Rothschein",
+   "tel": "603 894 091",
+   "email": "starosta@osik.cz"
+  },
+  "578649": {
+   "nazev": "Pustá Rybná",
+   "starosta": "Bc. Eva Pazderová",
+   "tel": "723 411 765",
+   "email": "starosta@pustarybna.cz"
+  },
+  "578622": {
+   "nazev": "Příluka",
+   "starosta": "David Šimek",
+   "tel": "605 149 504",
+   "email": "starosta@priluka.cz"
+  },
+  "578673": {
+   "nazev": "Rohozná",
+   "starosta": "Mgr. Rostislav Hakl",
+   "tel": "736 633 776",
+   "email": "info@rohozna.cz"
+  },
+  "578681": {
+   "nazev": "Rozhraní",
+   "starosta": "Zuzana Kašparová, DiS.",
+   "tel": "461 523 443",
+   "email": "obec@rozhrani.cz"
+  },
+  "580325": {
+   "nazev": "Sloupnice",
+   "starosta": "Milan Bečička",
+   "tel": "770 651 441",
+   "email": "starosta@sloupnice.cz"
+  },
+  "578801": {
+   "nazev": "Stašov",
+   "starosta": "Alena Vendolská",
+   "tel": "739 691 091",
+   "email": "starosta@stasov.cz"
+  },
+  "578843": {
+   "nazev": "Svojanov",
+   "starosta": "Lukáš Havlíček",
+   "tel": "731 612 076",
+   "email": "svojanovhavlicek@seznam.cz"
+  },
+  "578878": {
+   "nazev": "Telecí",
+   "starosta": "Jaroslav Šimon",
+   "tel": "461746141",
+   "email": "obec@teleci.cz"
+  },
+  "578932": {
+   "nazev": "Vendolí",
+   "starosta": "Vít Břenek",
+   "tel": "725 091 111",
+   "email": "starosta@obecvendoli.cz"
+  },
+  "581127": {
+   "nazev": "Vlčkov",
+   "starosta": "Milan Novák",
+   "tel": "602 134 784",
+   "email": "obec.vlckov@wo.cz"
+  },
+  "578967": {
+   "nazev": "Vítějeves",
+   "starosta": "Petr Havlíček",
+   "tel": "602 780 851",
+   "email": "obec@vitejeves.cz"
+  },
+  "578916": {
+   "nazev": "Újezdec",
+   "starosta": "Mgr. Barbora Dostálová",
+   "tel": "723632420",
+   "email": "obec.ujezdec@email.cz"
+  },
+  "572195": {
+   "nazev": "Želivsko",
+   "starosta": "Aneta Neudertová",
+   "tel": "605 521 354",
+   "email": "obec.zelivsko@seznam.cz"
+  },
+  "582646": {
+   "nazev": "Velké Opatovice",
+   "starosta": "Kateřina Gerbrichová",
+   "tel": "778 543 888",
+   "email": "starosta@velkeopatovice.cz"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+# Ruční obnova risy_starostove.json (starostové z risy.cz) a nasazení.
+# Spustí se v GitHubu: Actions → „Starostové z RISY“ → Run workflow.
+# Push z workflow nespustí jiné workflow, proto nasazení je přímo tady.
+name: Starostové z RISY
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  obnov:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stáhnout starosty z risy.cz
+        run: python3 scripts/risy_starostove.py
+      - name: Uložit do main, pokud se něco změnilo
+        id: commit
+        run: |
+          if git diff --quiet -- risy_starostove.json; then echo "zmena=ne" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add risy_starostove.json
+          git commit -m "Starostové z RISY: obnova $(date +%F)"
+          git push
+          echo "zmena=ano" >> "$GITHUB_OUTPUT"
+      - if: steps.commit.outputs.zmena == 'ano'
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_MOJE_BUDKY }}
+          projectId: moje-budky
+          channelId: live
