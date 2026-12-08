@@ -314,6 +314,7 @@ mark{background:#fde68a;color:#5b4708;padding:0 2px;border-radius:3px;}
 <button class="btn ghost small admonly" id="acBtn">💧 Porovnat s AquaControl</button>
 <button class="btn ghost small admonly" id="wdStarosty">👤 Doplnit starosty (Wikidata)</button>
 <button class="btn ghost small admonly" id="zustHrom">↪ Starostové zůstávají</button>
+<button class="btn ghost small admonly" id="risyStarosty">🏛️ Starostové z RISY</button>
 <input type="file" id="vxFile" accept=".xml,.zip,application/xml,text/xml" style="display:none" />
 <input type="file" id="cenyFile" accept=".xlsx,.xls,.xlsm" style="display:none" />
 <input type="file" id="objemFile" accept=".xlsx,.xls,.xlsm" style="display:none" />
@@ -1266,6 +1267,86 @@ function wdRender(){
 }
 document.getElementById("wdStarosty").addEventListener("click",wdStarostyOtevri);
 document.getElementById("zustHrom").addEventListener("click",zustavaHromadne);
+
+/* ---------- STAROSTOVÉ Z RISY (jen správce) ----------
+   risy.cz (Regionální informační servis MMR) má u obce starostu s telefonem
+   a e-mailem, ale neuvádí, k jakému datu. Nemá CORS, proto se stahuje skriptem
+   scripts/risy_starostove.py do risy_starostove.json. Tady se jméno porovná
+   se zvolenými zastupiteli 2026: kdo mezi nimi je, je nejspíš nový starosta
+   2026–2030; kdo ne, je na RISY nejspíš ještě starý údaj. */
+var _RISY=null, _RISYR=[];
+function risyZvolen(o,jm){
+  var t=jmTok(jm), zv=zvoleniV(o,"2026");
+  if(!zv.length||!t.length)return null;
+  for(var i=0;i<zv.length;i++){var w=jmTok(zv[i].jmeno);
+    if(t.every(function(x){return w.indexOf(x)>=0;})||(w.length&&w.every(function(x){return t.indexOf(x)>=0;})))return zv[i];}
+  return false;
+}
+function risyStejne(a,b){var x=jmTok(a),y=jmTok(b);return x.length&&y.length&&x.length===y.length&&x.every(function(t){return y.indexOf(t)>=0;});}
+function risyOtevri(){
+  if(!_SPRAVCE)return;
+  var mb=document.getElementById("mbody");
+  mb.innerHTML="<h2>🏛️ Starostové z RISY</h2><p class='msg'>Načítám risy_starostove.json…</p>";
+  document.getElementById("modal").classList.add("show");
+  fetch("risy_starostove.json?t="+Date.now()).then(function(r){if(!r.ok)throw new Error("risy_starostove.json: "+r.status);return r.json();})
+  .then(function(j){
+    _RISY=j;_RISYR=[];
+    OBCE.forEach(function(o){
+      var r=(j.obce||{})[String(o.kod)];if(!r||!r.starosta)return;
+      var z=risyZvolen(o,r.starosta);
+      // stav: 0 = mezi zvolenými 2026 (návrh), 1 = už zapsáno, 2 = není mezi zvolenými, 3 = výsledky 2026 chybí
+      var st=z===null?3:(z===false?2:(o.starosta_2026&&risyStejne(o.starosta_2026,z.jmeno)?1:0));
+      _RISYR.push({o:o,r:r,z:z,st:st});
+    });
+    _RISYR.sort(function(a,b){return a.st-b.st||a.o.nazev.localeCompare(b.o.nazev,"cs");});
+    risyRender();
+  }).catch(function(e){mb.innerHTML="<h2>🏛️ Starostové z RISY</h2><p class='msg'>⚠️ "+esc(e.message||String(e))+"</p>";});
+}
+function risyRender(){
+  var mb=document.getElementById("mbody"), N=[0,0,0,0];
+  _RISYR.forEach(function(x){N[x.st]++;});
+  var h="<h2>🏛️ Starostové z RISY</h2>"+
+    "<p class='msg'>Staženo z risy.cz "+esc(_RISY.stazeno||"?")+" · "+_RISYR.length+" obcí. "+
+    "<b>"+N[0]+"</b> starostů je mezi zvolenými 2026 (návrh k zapsání), "+N[1]+" už je zapsáno, "+
+    "<b>"+N[2]+"</b> mezi zvolenými 2026 není (na RISY nejspíš ještě starý údaj)"+(N[3]?", u "+N[3]+" obcí chybí výsledky 2026":"")+".</p>"+
+    "<p class='hint' style='margin:0 0 8px'>RISY neuvádí datum aktualizace ani místostarostu. Zaškrtnuté se zapíše jako starosta 2026–2030 "+
+    "ve znění ze zvolených; telefon a e-mail z RISY se doplní jen do prázdných polí. Předvyplněné jsou jen obce, které starostu 2026–2030 ještě nemají.</p>"+
+    "<div style='overflow:auto'><table style='width:100%;border-collapse:collapse;font-size:.85rem'><tr style='text-align:left;border-bottom:2px solid #ddd'>"+
+    "<th style='padding:4px'>Obec</th><th style='padding:4px'>RISY</th><th style='padding:4px'>Zvolen 2026?</th><th style='padding:4px'>Starosta 2026–2030 teď</th><th style='padding:4px'>Zapsat</th></tr>";
+  _RISYR.forEach(function(x,i){
+    var o=x.o, r=x.r, z=x.z;
+    var stary=o.starosta&&risyStejne(o.starosta,r.starosta);
+    var zv=x.st===3?"<span style='color:#aaa'>výsledky 2026 chybí</span>":
+      (z?"<span style='color:#2f6b3c'>✔ "+esc(z.jmeno)+"</span>"+(z.strana?"<div style='color:#889;font-size:.75rem'>"+esc(z.strana)+"</div>":""):
+      "<span style='color:#a0522d'>✖ není mezi zvolenými</span>");
+    var zap=x.st===0?"<label><input type='checkbox' class='risychk' data-i='"+i+"'"+(o.starosta_2026?"":" checked")+"> "+
+        (o.starosta_2026?"přepsat":"zapsat")+"</label>":(x.st===1?"<span style='color:#2f6b3c'>✔ stejné</span>":"—");
+    h+="<tr style='border-bottom:1px solid #eee"+(x.st>=2?";color:#777":"")+"'><td style='padding:4px'><b>"+esc(o.nazev)+"</b></td>"+
+      "<td style='padding:4px'>"+esc(r.starosta)+(stary?"<div style='color:#889;font-size:.75rem'>= starosta 2022–2026</div>":"")+
+        (r.tel?"<div style='color:#889;font-size:.75rem'>"+esc(r.tel)+"</div>":"")+"</td>"+
+      "<td style='padding:4px'>"+zv+"</td>"+
+      "<td style='padding:4px'>"+(o.starosta_2026?esc(o.starosta_2026):"<i style='color:#aaa'>prázdné</i>")+"</td>"+
+      "<td style='padding:4px'>"+zap+"</td></tr>";
+  });
+  h+="</table></div><div class='mtools'><button class='btn' id='risyUlozit'>💾 Zapsat zaškrtnuté</button></div><div class='msg' id='risyMsg'></div>";
+  mb.innerHTML=h;
+  document.getElementById("risyUlozit").addEventListener("click",function(){
+    var upd={}, n=0, ts=Date.now(), zdroj="RISY (risy.cz, staženo "+(_RISY.stazeno||"?")+")";
+    Array.prototype.forEach.call(mb.querySelectorAll(".risychk:checked"),function(c){
+      var x=_RISYR[+c.getAttribute("data-i")], o=x.o, k=o.kod+"/";
+      upd[k+"starosta_2026"]=x.z.jmeno; upd[k+"starosta_2026_zdroj"]=zdroj;
+      if(!o.starosta_2026_tel&&x.r.tel)upd[k+"starosta_2026_tel"]=x.r.tel;
+      if(!o.starosta_2026_email&&x.r.email)upd[k+"starosta_2026_email"]=x.r.email;
+      upd[k+"upravil"]=_USER.email; upd[k+"upravil_ts"]=ts; n++;
+    });
+    var msg=document.getElementById("risyMsg");
+    if(!n){msg.textContent="Nic není zaškrtnuté.";return;}
+    msg.textContent="Ukládám "+n+"…";
+    FDB.ref("volby_obce").update(upd).then(function(){msg.textContent="✅ Zapsáno "+n+" starostů 2026–2030.";})
+      .catch(function(e){msg.textContent="⚠️ "+(e&&e.message?e.message:e);});
+  });
+}
+document.getElementById("risyStarosty").addEventListener("click",risyOtevri);
 
 if(AUTH.isSignInWithEmailLink(window.location.href)){
   var em=localStorage.getItem("volby_email")||window.prompt("Potvrď svůj e-mail pro přihlášení:");
@@ -4860,7 +4941,7 @@ document.getElementById("acBtn").addEventListener("click",acOpen);
 document.getElementById("acFile").addEventListener("change",onAcFile);
 document.getElementById("kandFile").addEventListener("change",onKandFile);
 document.getElementById("importFile").addEventListener("change",onImportFiles);
-var VERZE="2026-11-11 · v83";
+var VERZE="2026-12-08 · v84";
 try{document.getElementById("verze").textContent="verze "+VERZE;}catch(e){}
 </script>
 </body></html>

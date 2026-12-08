@@ -7,7 +7,8 @@
       "**/.*",
       "**/node_modules/**",
       "README.md",
-      "TODO.md"
+      "TODO.md",
+      "scripts/**"
     ],
     "headers": [
       { "source": "index.html", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] },
