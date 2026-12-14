@@ -1,0 +1,849 @@
+[
+ {
+  "nazev": "Borušov",
+  "kod": "572632",
+  "web": "www.borusov.cz",
+  "email": "obec@borusov.cz",
+  "starosta_risy": "Lenka Šedá"
+ },
+ {
+  "nazev": "Dlouhá Loučka",
+  "kod": "577987",
+  "web": "www.obecdlouhaloucka.cz",
+  "email": "urad@obecdlouhaloucka.cz",
+  "starosta_risy": "Mgr. Bc. Libor Cach"
+ },
+ {
+  "nazev": "Dětřichov u Moravské Třebové",
+  "kod": "572683",
+  "web": "www.detrichovumt.cz",
+  "email": "obec@detrichovumt.cz",
+  "starosta_risy": "Jan Schiller"
+ },
+ {
+  "nazev": "Janůvky",
+  "kod": "578142",
+  "web": "www.obecjanuvky.cz",
+  "email": "obecjanuvky@tiscali.cz",
+  "starosta_risy": "Antonín Skácel"
+ },
+ {
+  "nazev": "Koruna",
+  "kod": "578266",
+  "web": "www.obec-koruna.cz",
+  "email": "info@obec-koruna.cz",
+  "starosta_risy": "Lukáš Bartášek"
+ },
+ {
+  "nazev": "Krasíkov",
+  "kod": "580490",
+  "web": "www.obec-krasikov.cz",
+  "email": "obec@obec-krasikov.cz",
+  "starosta_risy": "Petr Jeřábek"
+ },
+ {
+  "nazev": "Kunčina",
+  "kod": "578282",
+  "web": "www.obeckuncina.cz",
+  "email": "obec@obeckuncina.cz",
+  "starosta_risy": "Bc. Miroslav Kubín"
+ },
+ {
+  "nazev": "Křenov",
+  "kod": "578274",
+  "web": "www.obeckrenov.cz",
+  "email": "obec.krenov@seznam.cz",
+  "starosta_risy": "Václav Dvořák"
+ },
+ {
+  "nazev": "Linhartice",
+  "kod": "578339",
+  "web": "www.linhartice.cz",
+  "email": "obec@linhartice.cz",
+  "starosta_risy": "Marcela Šípová"
+ },
+ {
+  "nazev": "Malíkov",
+  "kod": "578371",
+  "web": "www.obecmalikov.cz",
+  "email": "info@obecmalikov.cz",
+  "starosta_risy": "Lucie Přikrylová"
+ },
+ {
+  "nazev": "Mladějov na Moravě",
+  "kod": "578401",
+  "web": "www.mladejovnamorave.cz",
+  "email": "ou.mladejov@tiscali.cz",
+  "starosta_risy": "Lukáš Marek, DiS."
+ },
+ {
+  "nazev": "Moravská Třebová",
+  "kod": "578444",
+  "web": "www.mtrebova.cz",
+  "email": "",
+  "starosta_risy": ""
+ },
+ {
+  "nazev": "Radkov",
+  "kod": "574333",
+  "web": "www.radkov-sy.cz",
+  "email": "obecradkov@tiscali.cz",
+  "starosta_risy": "Hana Gottwaldová"
+ },
+ {
+  "nazev": "Rozstání",
+  "kod": "578690",
+  "web": "www.rozstani.com",
+  "email": "ou.rozstani@tiscali.cz",
+  "starosta_risy": "Radka Kaštánková"
+ },
+ {
+  "nazev": "Rudná",
+  "kod": "578703",
+  "web": "www.rudnasy.cz",
+  "email": "obec@rudnasy.cz",
+  "starosta_risy": "Vladimír Žváček"
+ },
+ {
+  "nazev": "Rychnov na Moravě",
+  "kod": "578711",
+  "web": "www.rychnovnm.cz",
+  "email": "info@rychnovnm.cz",
+  "starosta_risy": "Milan Hána"
+ },
+ {
+  "nazev": "Staré Město",
+  "kod": "578789",
+  "web": "www.stare-mesto.eu",
+  "email": "starosta@stare-mesto.eu",
+  "starosta_risy": "Jarmila Řezníčková"
+ },
+ {
+  "nazev": "Třebařov",
+  "kod": "578908",
+  "web": "www.trebarov.cz",
+  "email": "obec@trebarov.cz",
+  "starosta_risy": "Martin Driml"
+ },
+ {
+  "nazev": "Útěchov",
+  "kod": "572624",
+  "web": "www.utechov.cz",
+  "email": "utechov@utechov.cz",
+  "starosta_risy": "Ladislav Šafr"
+ },
+ {
+  "nazev": "Banín",
+  "kod": "572560",
+  "web": "www.banin.cz",
+  "email": "ucetni@banin.cz",
+  "starosta_risy": "Lubomír Šmerda"
+ },
+ {
+  "nazev": "Brněnec",
+  "kod": "577863",
+  "web": "obec.brnenec.cz",
+  "email": "e-podatelna@brnenec.cz",
+  "starosta_risy": "Mgr. Blahoslav Kašpar"
+ },
+ {
+  "nazev": "Bělá nad Svitavou",
+  "kod": "572586",
+  "web": "www.obec-bela.cz",
+  "email": "obec@obec-bela.cz",
+  "starosta_risy": "Jiří Jílek"
+ },
+ {
+  "nazev": "Chrastavec",
+  "kod": "578126",
+  "web": "www.obecchrastavec.cz",
+  "email": "ou.chrastavec@email.cz",
+  "starosta_risy": "Zdeněk Kadlec"
+ },
+ {
+  "nazev": "Dětřichov u Svitav",
+  "kod": "577961",
+  "web": "www.obecdetrichov.cz",
+  "email": "starosta.detrichov@seznam.cz",
+  "starosta_risy": "Tomáš Mrštný"
+ },
+ {
+  "nazev": "Hradec nad Svitavou",
+  "kod": "572691",
+  "web": "www.hradecnadsvitavou.cz",
+  "email": "obec@hradecnadsvitavou.cz",
+  "starosta_risy": "Kamil Pavliš"
+ },
+ {
+  "nazev": "Lavičné",
+  "kod": "578304",
+  "web": "www.lavicne.cz",
+  "email": "obec.lavicne@seznam.cz",
+  "starosta_risy": "Jana Bártová"
+ },
+ {
+  "nazev": "Mikuleč",
+  "kod": "578398",
+  "web": "www.obecmikulec.net",
+  "email": "info@obecmikulec.net",
+  "starosta_risy": "Ing. Josef Dvořák"
+ },
+ {
+  "nazev": "Opatov",
+  "kod": "578487",
+  "web": "www.obecopatov.cz",
+  "email": "obecopatov@seznam.cz",
+  "starosta_risy": "Ing. Petr Kovář"
+ },
+ {
+  "nazev": "Opatovec",
+  "kod": "572721",
+  "web": "www.opatovec.cz",
+  "email": "obec@opatovec.cz",
+  "starosta_risy": "Lukáš Kudrna"
+ },
+ {
+  "nazev": "Pohledy",
+  "kod": "578550",
+  "web": "www.obec-pohledy.cz",
+  "email": "obec.pohledy@email.cz",
+  "starosta_risy": "Ing. Irena Primasová"
+ },
+ {
+  "nazev": "Radiměř",
+  "kod": "578657",
+  "web": "www.obec-radimer.cz",
+  "email": "",
+  "starosta_risy": ""
+ },
+ {
+  "nazev": "Sklené",
+  "kod": "578754",
+  "web": "www.obec-sklene.cz",
+  "email": "obu.sklene@tiscali.cz",
+  "starosta_risy": "Jolana Kouřilová"
+ },
+ {
+  "nazev": "Svitavy",
+  "kod": "577731",
+  "web": "www.svitavy.cz",
+  "email": "",
+  "starosta_risy": ""
+ },
+ {
+  "nazev": "Študlov",
+  "kod": "578860",
+  "web": "www.studlovsvitavy.cz",
+  "email": "podatelna@studlovsvitavy.cz",
+  "starosta_risy": "Stanislava Ochranová"
+ },
+ {
+  "nazev": "Borová",
+  "kod": "577839",
+  "web": "www.borova.cz",
+  "email": "podatelna@borova.cz",
+  "starosta_risy": "Mgr. Lenka Tlustá"
+ },
+ {
+  "nazev": "Jedlová",
+  "kod": "578185",
+  "web": "www.jedlova.com",
+  "email": "referent@obecjedlova.cz",
+  "starosta_risy": "Radomil Horníček"
+ },
+ {
+  "nazev": "Kamenec u Poličky",
+  "kod": "578207",
+  "web": "www.obec-kamenec.cz",
+  "email": "urad@obec-kamenec.cz",
+  "starosta_risy": "Petr Šváb"
+ },
+ {
+  "nazev": "Korouhev",
+  "kod": "578258",
+  "web": "www.obeckorouhev.cz",
+  "email": "obec.korouhev@email.cz",
+  "starosta_risy": "Mgr. Ladislav Filipi"
+ },
+ {
+  "nazev": "Květná",
+  "kod": "578291",
+  "web": "www.kvetna.cz",
+  "email": "obec@kvetna.cz",
+  "starosta_risy": "Ing. Petr Škvařil"
+ },
+ {
+  "nazev": "Oldříš",
+  "kod": "578479",
+  "web": "www.oldris.cz",
+  "email": "obec.oldris@email.cz",
+  "starosta_risy": "Michal Serafin"
+ },
+ {
+  "nazev": "Polička",
+  "kod": "578576",
+  "web": "www.policka.org",
+  "email": "",
+  "starosta_risy": ""
+ },
+ {
+  "nazev": "Pomezí",
+  "kod": "578584",
+  "web": "www.obecpomezi.cz",
+  "email": "obecpomezi@seznam.cz",
+  "starosta_risy": "Mgr. Tomáš Lopour"
+ },
+ {
+  "nazev": "Pustá Kamenice",
+  "kod": "578631",
+  "web": "www.pustakamenice.cz",
+  "email": "obec@pustakamenice.cz",
+  "starosta_risy": "Jaroslav Sklenář, DiS."
+ },
+ {
+  "nazev": "Sádek",
+  "kod": "578720",
+  "web": "www.obecsadek.cz",
+  "email": "obec@obecsadek.cz",
+  "starosta_risy": "Eliška Mešťanová"
+ },
+ {
+  "nazev": "Trpín",
+  "kod": "578886",
+  "web": "www.trpin.cz",
+  "email": "obec@trpin.cz",
+  "starosta_risy": "Ing. Josef Štaud"
+ },
+ {
+  "nazev": "Čistá",
+  "kod": "577944",
+  "web": "www.cista.info",
+  "email": "kancelar@oucista.cz",
+  "starosta_risy": "Mgr. Petr Dřínovský"
+ },
+ {
+  "nazev": "Široký Důl",
+  "kod": "578851",
+  "web": "sirokydul.cz",
+  "email": "obec.sirokydul@seznam.cz",
+  "starosta_risy": "Pavel Krejsa"
+ },
+ {
+  "nazev": "Benátky",
+  "kod": "577774",
+  "web": "obecbenatky.cz",
+  "email": "obec@obecbenatky.cz",
+  "starosta_risy": "Jan Rada, DiS."
+ },
+ {
+  "nazev": "Bohuňovice",
+  "kod": "577821",
+  "web": "www.bohunovice.net",
+  "email": "obec@bohunovice.net",
+  "starosta_risy": "Jaromír Gregor"
+ },
+ {
+  "nazev": "Budislav",
+  "kod": "577910",
+  "web": "www.obecbudislav.cz",
+  "email": "info@obecbudislav.cz",
+  "starosta_risy": "Luboš Šplíchal"
+ },
+ {
+  "nazev": "Cerekvice nad Loučnou",
+  "kod": "577936",
+  "web": "cerekvice.eu",
+  "email": "obec@cerekvice.eu",
+  "starosta_risy": "Ing. Josef Abraham"
+ },
+ {
+  "nazev": "Chotěnov",
+  "kod": "578100",
+  "web": "www.chotenov.cz",
+  "email": "obec.chotenov@seznam.cz",
+  "starosta_risy": "Jitka Boštíková"
+ },
+ {
+  "nazev": "Desná",
+  "kod": "572357",
+  "web": "www.obecdesna.cz",
+  "email": "ou@obecdesna.cz",
+  "starosta_risy": "Jaroslav Kladivo"
+ },
+ {
+  "nazev": "Dolní Újezd",
+  "kod": "577995",
+  "web": "www.dolniujezd.cz",
+  "email": "obec@dolniujezd.cz",
+  "starosta_risy": "Miloš Vrabec"
+ },
+ {
+  "nazev": "Horní Újezd",
+  "kod": "572365",
+  "web": "www.horniujezd.cz",
+  "email": "starosta@horniujezd.cz",
+  "starosta_risy": "Mgr. Marie Horváthová Janoušková"
+ },
+ {
+  "nazev": "Janov",
+  "kod": "578134",
+  "web": "www.janov-sy.cz",
+  "email": "obec@janov-sy.cz",
+  "starosta_risy": "Luboš Jiskra"
+ },
+ {
+  "nazev": "Litomyšl",
+  "kod": "578347",
+  "web": "www.litomysl.cz",
+  "email": "",
+  "starosta_risy": ""
+ },
+ {
+  "nazev": "Lubná",
+  "kod": "578355",
+  "web": "www.lubna.cz",
+  "email": "obec@lubna.cz",
+  "starosta_risy": "Josef Chadima"
+ },
+ {
+  "nazev": "Morašice",
+  "kod": "578428",
+  "web": "www.morasice.cz",
+  "email": "podatelna@morasice.cz",
+  "starosta_risy": "Pavlína Jarešová"
+ },
+ {
+  "nazev": "Nová Sídla",
+  "kod": "572608",
+  "web": "www.novasidla.cz",
+  "email": "novasidla@email.cz",
+  "starosta_risy": "Josef Vít"
+ },
+ {
+  "nazev": "Poříčí u Litomyšle",
+  "kod": "572373",
+  "web": "www.obecporici.cz",
+  "email": "ucetni@obecporici.cz",
+  "starosta_risy": "František Bartoš"
+ },
+ {
+  "nazev": "Sebranice",
+  "kod": "578738",
+  "web": "www.sebranice.cz",
+  "email": "obec@sebranice.cz",
+  "starosta_risy": "Lenka Karalová"
+ },
+ {
+  "nazev": "Sedliště",
+  "kod": "578746",
+  "web": "www.sedliste.net",
+  "email": "obec@sedliste.net",
+  "starosta_risy": "Pavel Novák"
+ },
+ {
+  "nazev": "Strakov",
+  "kod": "578819",
+  "web": "www.strakov.cz",
+  "email": "obec@strakov.cz",
+  "starosta_risy": "Mgr. Jan Janypka"
+ },
+ {
+  "nazev": "Suchá Lhota",
+  "kod": "578835",
+  "web": "www.suchalhota.cz",
+  "email": "suchalhota@lit.cz",
+  "starosta_risy": "Lenka Drahošová"
+ },
+ {
+  "nazev": "Trstěnice",
+  "kod": "578894",
+  "web": "www.trstenice.cz",
+  "email": "obec@trstenice.cz",
+  "starosta_risy": "Bc. Roman Kmošek"
+ },
+ {
+  "nazev": "Tržek",
+  "kod": "572616",
+  "web": "www.trzek.cz",
+  "email": "outrzek@trzek.lit.cz",
+  "starosta_risy": "Ing. Iva Daťková"
+ },
+ {
+  "nazev": "Vidlatá Seč",
+  "kod": "578941",
+  "web": "www.vidlatasec.cz",
+  "email": "vidlata.sec@worldonline.cz",
+  "starosta_risy": "Jaroslav Renza"
+ },
+ {
+  "nazev": "České Heřmanice",
+  "kod": "580040",
+  "web": "www.ceskehermanice.cz",
+  "email": "urad@ceskehermanice.cz",
+  "starosta_risy": "Miloš Sobel"
+ },
+ {
+  "nazev": "Řídký",
+  "kod": "572233",
+  "web": "www.obecridky.cz",
+  "email": "info@obecridky.cz",
+  "starosta_risy": "Jan Šafránek"
+ },
+ {
+  "nazev": "Bezděčí u Trnávky",
+  "kod": "574309",
+  "web": "www.bezdeci-unerazka.cz",
+  "email": "starosta@bezdeci-unerazka.cz",
+  "starosta_risy": "Petra Klíčová"
+ },
+ {
+  "nazev": "Biskupice",
+  "kod": "572519",
+  "web": "www.biskupice.cz",
+  "email": "biskupice@biskupice.cz",
+  "starosta_risy": "Dalibor Šebek"
+ },
+ {
+  "nazev": "Bělá u Jevíčka",
+  "kod": "505391",
+  "web": "www.belaujev.net",
+  "email": "oubela@belaujev.net",
+  "starosta_risy": "Petr Nárožný"
+ },
+ {
+  "nazev": "Březina",
+  "kod": "577871",
+  "web": "www.obecbrezina.com",
+  "email": "obec.brezina@post.cz",
+  "starosta_risy": "Václav Slechan"
+ },
+ {
+  "nazev": "Březinky",
+  "kod": "572250",
+  "web": "www.brezinky.cz",
+  "email": "obec@brezinky.cz",
+  "starosta_risy": "Jiří Wolf"
+ },
+ {
+  "nazev": "Chornice",
+  "kod": "578096",
+  "web": "www.obecchornice.cz",
+  "email": "obec.chornice@jevicko.net",
+  "starosta_risy": "Jiří Smékal"
+ },
+ {
+  "nazev": "Hartinkov",
+  "kod": "572284",
+  "web": "hartinkov.cz",
+  "email": "podatelna@obec-hartinkov.cz",
+  "starosta_risy": "Michal Sedláček"
+ },
+ {
+  "nazev": "Jaroměřice",
+  "kod": "578151",
+  "web": "www.jaromerice.cz",
+  "email": "obecjaromerice@cmail.cz",
+  "starosta_risy": "Mgr. Iveta Glocová"
+ },
+ {
+  "nazev": "Jevíčko",
+  "kod": "578193",
+  "web": "www.jevicko.cz",
+  "email": "",
+  "starosta_risy": ""
+ },
+ {
+  "nazev": "Kladky",
+  "kod": "589594",
+  "web": "www.obeckladky.cz",
+  "email": "obec.kladky@volny.cz",
+  "starosta_risy": "Jiří Křeček"
+ },
+ {
+  "nazev": "Městečko Trnávka",
+  "kod": "578380",
+  "web": "www.mtrnavka.cz",
+  "email": "ou@mtrnavka.cz",
+  "starosta_risy": "Jana Sablíková, DiS."
+ },
+ {
+  "nazev": "Roubanina",
+  "kod": "513709",
+  "web": "www.roubanina.cz",
+  "email": "roubanina@roubanina.cz",
+  "starosta_risy": "Petr Dvořáček"
+ },
+ {
+  "nazev": "Slatina",
+  "kod": "578762",
+  "web": "www.obec-slatina.cz",
+  "email": "info@obec-slatina.cz",
+  "starosta_risy": "Michal Kaderka"
+ },
+ {
+  "nazev": "Vranová Lhota",
+  "kod": "578975",
+  "web": "www.vranovalhota.cz",
+  "email": "obec@vranovalhota.cz",
+  "starosta_risy": "Marie Vychodilová"
+ },
+ {
+  "nazev": "Vrážné",
+  "kod": "572292",
+  "web": "www.vrazneujevicka.cz",
+  "email": "obec@vrazne.org",
+  "starosta_risy": "Jana Hegerová"
+ },
+ {
+  "nazev": "Vysoká",
+  "kod": "578991",
+  "web": "www.vysoka.net",
+  "email": "o.vysoka@seznam.cz",
+  "starosta_risy": "Milan Křeček"
+ },
+ {
+  "nazev": "Víska u Jevíčka",
+  "kod": "578959",
+  "web": "www.viskaujevicka.cz",
+  "email": "obecviska@gmail.com",
+  "starosta_risy": "Eva Toulová"
+ },
+ {
+  "nazev": "Bohuňov",
+  "kod": "577812",
+  "web": "www.obecbohunov.cz",
+  "email": "starosta@obecbohunov.cz",
+  "starosta_risy": "Ing. Zdeňka Koudelková"
+ },
+ {
+  "nazev": "Bystré",
+  "kod": "577928",
+  "web": "www.bystre.cz",
+  "email": "",
+  "starosta_risy": ""
+ },
+ {
+  "nazev": "Březiny",
+  "kod": "577898",
+  "web": "www.breziny.net",
+  "email": "obec@breziny.net",
+  "starosta_risy": "Martin Luňáček"
+ },
+ {
+  "nazev": "Březová nad Svitavou",
+  "kod": "505145",
+  "web": "www.brezova.cz",
+  "email": "",
+  "starosta_risy": ""
+ },
+ {
+  "nazev": "Chmelík",
+  "kod": "572730",
+  "web": "www.obecchmelik.cz",
+  "email": "obec.chmelik@tiscali.cz",
+  "starosta_risy": "František Kunart"
+ },
+ {
+  "nazev": "Chotovice",
+  "kod": "578118",
+  "web": "www.chotovice.info",
+  "email": "obec@chotovice.info",
+  "starosta_risy": "Ing. Václav Tměj"
+ },
+ {
+  "nazev": "Gruna",
+  "kod": "574325",
+  "web": "www.gruna.eu",
+  "email": "obec.gruna@worldonline.cz",
+  "starosta_risy": "Milan Křivánek"
+ },
+ {
+  "nazev": "Hartmanice",
+  "kod": "578037",
+  "web": "www.hartmanice.net",
+  "email": "starosta@hartmanice.net",
+  "starosta_risy": "Ing. Libor Pospíšil"
+ },
+ {
+  "nazev": "Horky",
+  "kod": "578053",
+  "web": "www.horkyulitomysle.cz",
+  "email": "obec.horky55@gmail.com",
+  "starosta_risy": "Josef Pechanec"
+ },
+ {
+  "nazev": "Jarošov",
+  "kod": "578169",
+  "web": "www.obecjarosov.cz",
+  "email": "obec.jarosov@tiscali.cz",
+  "starosta_risy": "Ing. Martin Olbrich"
+ },
+ {
+  "nazev": "Javorník",
+  "kod": "572713",
+  "web": "www.svitavskoweb.cz",
+  "email": "javornik.obec@tiscali.cz",
+  "starosta_risy": "Bc. Josef Juřík"
+ },
+ {
+  "nazev": "Kamenná Horka",
+  "kod": "578215",
+  "web": "www.obeckamennahorka.cz",
+  "email": "obec@obeckamennahorka.cz",
+  "starosta_risy": "Lucie Podborská"
+ },
+ {
+  "nazev": "Karle",
+  "kod": "572748",
+  "web": "www.svitavskoweb.cz",
+  "email": "obec.karle@svi.cz",
+  "starosta_risy": "Petr Nevrkla"
+ },
+ {
+  "nazev": "Koclířov",
+  "kod": "578231",
+  "web": "www.koclirov.cz",
+  "email": "obec@koclirov.cz",
+  "starosta_risy": "Jiří Tesař"
+ },
+ {
+  "nazev": "Kukle",
+  "kod": "572594",
+  "web": "obec-kukle.cz",
+  "email": "obec.kukle@kukle.cz",
+  "starosta_risy": "Vladislava Luňáčková"
+ },
+ {
+  "nazev": "Makov",
+  "kod": "578363",
+  "web": "www.obecmakov.cz",
+  "email": "starosta@obecmakov.cz",
+  "starosta_risy": "neuveden"
+ },
+ {
+  "nazev": "Nedvězí",
+  "kod": "578452",
+  "web": "www.obec-nedvezi.cz",
+  "email": "obec.nedvezi@tiscali.cz",
+  "starosta_risy": "Ing. Pavel Mareček"
+ },
+ {
+  "nazev": "Nová Ves u Jarošova",
+  "kod": "572438",
+  "web": "www.obecnovaves.com",
+  "email": "ou.novavesujar@seznam.cz",
+  "starosta_risy": "Tomáš Abraham"
+ },
+ {
+  "nazev": "Němčice",
+  "kod": "580694",
+  "web": "nemcice.uo.cz",
+  "email": "nemcice@uo.cz",
+  "starosta_risy": "Ing. Josef Racek"
+ },
+ {
+  "nazev": "Osík",
+  "kod": "578509",
+  "web": "www.osik.cz",
+  "email": "starosta@osik.cz",
+  "starosta_risy": "Ing. Karel Rothschein"
+ },
+ {
+  "nazev": "Pustá Rybná",
+  "kod": "578649",
+  "web": "www.pustarybna.cz",
+  "email": "ou@pustarybna.cz",
+  "starosta_risy": "Bc. Eva Pazderová"
+ },
+ {
+  "nazev": "Příluka",
+  "kod": "578622",
+  "web": "www.priluka.cz",
+  "email": "obec@priluka.cz",
+  "starosta_risy": "David Šimek"
+ },
+ {
+  "nazev": "Rohozná",
+  "kod": "578673",
+  "web": "www.rohozna.cz",
+  "email": "info@rohozna.cz",
+  "starosta_risy": "Mgr. Rostislav Hakl"
+ },
+ {
+  "nazev": "Rozhraní",
+  "kod": "578681",
+  "web": "www.rozhrani.cz",
+  "email": "obec@rozhrani.cz",
+  "starosta_risy": "Zuzana Kašparová, DiS."
+ },
+ {
+  "nazev": "Sloupnice",
+  "kod": "580325",
+  "web": "www.sloupnice.cz",
+  "email": "podatelna@sloupnice.cz",
+  "starosta_risy": "Milan Bečička"
+ },
+ {
+  "nazev": "Stašov",
+  "kod": "578801",
+  "web": "www.obec-stasov.cz",
+  "email": "stasov@stasov.cz",
+  "starosta_risy": "Alena Vendolská"
+ },
+ {
+  "nazev": "Svojanov",
+  "kod": "578843",
+  "web": "www.mestyssvojanov.cz",
+  "email": "",
+  "starosta_risy": ""
+ },
+ {
+  "nazev": "Telecí",
+  "kod": "578878",
+  "web": "www.teleci.cz",
+  "email": "obec@teleci.cz",
+  "starosta_risy": "Jaroslav Šimon"
+ },
+ {
+  "nazev": "Vendolí",
+  "kod": "578932",
+  "web": "obecvendoli.cz",
+  "email": "podatelna@obecvendoli.cz",
+  "starosta_risy": "Vít Břenek"
+ },
+ {
+  "nazev": "Vlčkov",
+  "kod": "581127",
+  "web": "www.vlckov.eu",
+  "email": "obec.vlckov@wo.cz",
+  "starosta_risy": "Milan Novák"
+ },
+ {
+  "nazev": "Vítějeves",
+  "kod": "578967",
+  "web": "www.vitejeves.eu",
+  "email": "obec@vitejeves.cz",
+  "starosta_risy": "Petr Havlíček"
+ },
+ {
+  "nazev": "Újezdec",
+  "kod": "578916",
+  "web": "www.obecujezdec.cz",
+  "email": "obec.ujezdec@email.cz",
+  "starosta_risy": "Mgr. Barbora Dostálová"
+ },
+ {
+  "nazev": "Želivsko",
+  "kod": "572195",
+  "web": "www.zelivsko.cz",
+  "email": "obec.zelivsko@seznam.cz",
+  "starosta_risy": "Aneta Neudertová"
+ },
+ {
+  "nazev": "Velké Opatovice",
+  "kod": "582646",
+  "web": "www.velkeopatovice.cz",
+  "email": "",
+  "starosta_risy": ""
+ }
+]
