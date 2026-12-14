@@ -46,7 +46,7 @@ Jistota: ✅ = potvrzeno zápisem z ustavujícího zasedání nebo stránkou s o
 | Karle | Petr Nevrkla | Bc. Jonáš Ingr | – | ✅ |
 | Kladky | Jiří Křeček | Ing. Josef Hofman | Daniela Večeřová / Kateřina Navrátilová (účetní, matrikářka) | 🟡 |
 | Koclířov | Jiří Tesař | Martin Večerek | – | 🟡 |
-| Korouhev | Radek Novotný | Ladislav Filipi 
+| Korouhev | Radek Novotný | Mgr. Ladislav Filipi | Bc. Ludmila Uhliariková | ✅ |
 | Koruna | Lukáš Bartášek | Bc. Petra Jordánová, DiS. | Ivana Bartášková | ✅ |
 | Krasíkov | Bc. Martin Pavliš | Ing. Jiří Nesporý | – | 🟡 |
 | Kukle | Vladislava Luňáčková | Čeněk Volkov | Ing. Lenka Nepovímová | ✅ |
