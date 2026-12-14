@@ -314,6 +314,8 @@ mark{background:#fde68a;color:#5b4708;padding:0 2px;border-radius:3px;}
 <button class="btn ghost small admonly" id="acBtn">💧 Porovnat s AquaControl</button>
 <button class="btn ghost small admonly" id="wdStarosty">👤 Doplnit starosty (Wikidata)</button>
 <button class="btn ghost small admonly" id="zustHrom">↪ Starostové zůstávají</button>
+<button class="btn ghost small admonly" id="vedeniImp">📥 Vedení z webů obcí (JSON)</button>
+<input type="file" id="vedeniFile" accept=".json,application/json" style="display:none" />
 <input type="file" id="vxFile" accept=".xml,.zip,application/xml,text/xml" style="display:none" />
 <input type="file" id="cenyFile" accept=".xlsx,.xls,.xlsm" style="display:none" />
 <input type="file" id="objemFile" accept=".xlsx,.xls,.xlsm" style="display:none" />
@@ -1264,6 +1266,89 @@ function wdRender(){
       .catch(function(e){msg.textContent="⚠️ "+(e&&e.message?e.message:e);});
   });
 }
+
+// Import vedení obcí po volbách 2026 ze souboru import_zastupitelstva_2026.json
+// (starosta, místostarosta, účetní + zdroj). Nic se nepřepíše bez zaškrtnutí;
+// předzaškrtnuté jsou jen prázdné hodnoty z potvrzených zdrojů.
+var _VI=[];
+function vedeniImpOtevri(){
+  if(!_SPRAVCE)return;
+  document.getElementById("vedeniFile").value="";
+  document.getElementById("vedeniFile").click();
+}
+function vedeniImpNacti(file){
+  var rd=new FileReader();
+  rd.onload=function(){
+    var d;try{d=JSON.parse(rd.result);}catch(e){alert("Soubor není platný JSON.");return;}
+    var arr=d&&d.obce;if(!arr||!arr.length){alert("V souboru nejsou žádné obce.");return;}
+    var byKod={};OBCE.forEach(function(o){byKod[o.kod]=o;});
+    _VI=[];var neznam=[];
+    arr.forEach(function(x){var o=byKod[String(x.kod)];if(!o){neznam.push(x.nazev||x.kod);return;}_VI.push({o:o,x:x});});
+    _VI.sort(function(a,b){return a.o.nazev.localeCompare(b.o.nazev,"cs");});
+    vedeniImpRender(neznam,d.nenalezeno||[]);
+  };
+  rd.readAsText(file,"utf-8");
+}
+function vedeniImpRender(neznam,nenalezeno){
+  var mb=document.getElementById("mbody");
+  var POLE=[["starosta_2026","starosta_2026","Starosta 2026–30","starosta"],["mistostarosta_2026","mistostarosta_2026","Místostarosta 2026–30","mistostarosta"],["ucetni","ucetni","Účetní",""]];
+  function potv(x){return /^potvrzeno/.test(x.jistota||"")||/potvrzeno \(/.test(x.jistota||"");}
+  var nPot=_VI.filter(function(v){return potv(v.x);}).length;
+  var h="<h2>📥 Vedení z webů obcí</h2>"+
+    "<p class='msg'>Soubor obsahuje "+_VI.length+" obcí ("+nPot+" potvrzených zápisem z ustavujícího zasedání). "+
+    "Předzaškrtnuté jsou jen <b>prázdné</b> hodnoty z potvrzených zdrojů. Rozdíl proti stávajícímu údaji se nikdy nepřepíše sám – zaškrtni ho ručně. "+
+    "Zdroje jsou webové stránky obcí, ber je jako návrh.</p>"+
+    "<div style='margin:6px 0'><button class='btn ghost small' id='viPot'>Zaškrtnout jen prázdné potvrzené</button> "+
+    "<button class='btn ghost small' id='viVse'>Zaškrtnout i nepotvrzené prázdné</button> "+
+    "<button class='btn ghost small' id='viNic'>Odškrtnout vše</button> "+
+    "<label style='margin-left:8px;font-size:.85rem'><input type='checkbox' id='viJenZm'> jen obce se změnou</label></div>"+
+    "<div style='overflow:auto'><table style='width:100%;border-collapse:collapse;font-size:.85rem' id='viTab'><tr style='text-align:left;border-bottom:2px solid #ddd'>"+
+    "<th style='padding:4px'>Obec</th><th style='padding:4px'>Starosta (teď → návrh)</th><th style='padding:4px'>Místostarosta (teď → návrh)</th><th style='padding:4px'>Účetní (teď → návrh)</th><th style='padding:4px'>Zdroj</th></tr>";
+  _VI.forEach(function(v,i){
+    var o=v.o,x=v.x,ok=potv(x),zm=false;
+    var cells=POLE.map(function(p){
+      var nov=(x[p[0]]||"").trim(),cur=(o[p[1]]||"").trim(),pre=p[3]?(o[p[3]]||"").trim():"";
+      if(!nov)return "<td style='padding:4px;color:#aaa'>—"+(cur?" <span style='color:#666'>(teď: "+esc(cur)+")</span>":"")+"</td>";
+      if(cur&&fold(cur)===fold(nov))return "<td style='padding:4px'><span style='color:#2f6b3c'>✔ "+esc(cur)+"</span></td>";
+      zm=true;
+      var info=pre?(fold(pre)===fold(nov)?"<div style='font-size:.72rem;color:#2f6b3c'>shoduje se s 2022–26</div>":"<div style='font-size:.72rem;color:#b5453a'>2022–26: "+esc(pre)+" → <b>nové jméno</b></div>"):"";
+      return "<td style='padding:4px'>"+(cur?esc(cur):"<i style='color:#aaa'>prázdné</i>")+" → "+
+        "<label><input type='checkbox' class='viChk' data-i='"+i+"' data-p='"+p[0]+"' data-ok='"+(ok?1:0)+"' data-prazdne='"+(cur?0:1)+"'> <b>"+esc(nov)+"</b></label>"+info+"</td>";
+    }).join("");
+    var url=(x.zdroj&&x.zdroj[0])||x.web||"";
+    h+="<tr class='viRow' data-zm='"+(zm?1:0)+"' style='border-bottom:1px solid #eee;vertical-align:top'><td style='padding:4px'><b>"+esc(o.nazev)+"</b><div style='font-size:.72rem;color:"+(ok?"#2f6b3c":"#a07a1a")+"'>"+(ok?"✅ potvrzeno":"🟡 nepotvrzeno")+"</div></td>"+cells+
+      "<td style='padding:4px;font-size:.75rem'>"+(url?"<a href='"+esc(url)+"' target='_blank' rel='noopener'>zdroj</a>":"")+(x.poznamka?"<div style='color:#666'>"+esc(x.poznamka)+"</div>":"")+"</td></tr>";
+  });
+  h+="</table></div>";
+  if(neznam.length)h+="<p class='msg'>Obce ze souboru, které v aplikaci nejsou: "+esc(neznam.join(", "))+".</p>";
+  if(nenalezeno.length)h+="<details><summary>Obce bez údajů v souboru ("+nenalezeno.length+")</summary><p class='msg'>"+esc(nenalezeno.join(", "))+"</p></details>";
+  h+="<div class='mtools'><button class='btn' id='viUloz'>💾 Zapsat zaškrtnuté</button></div><div class='msg' id='viMsg'></div>";
+  mb.innerHTML=h;
+  document.getElementById("modal").classList.add("show");
+  function chks(){return Array.prototype.slice.call(mb.querySelectorAll(".viChk"));}
+  document.getElementById("viPot").addEventListener("click",function(){chks().forEach(function(c){c.checked=c.getAttribute("data-ok")==="1"&&c.getAttribute("data-prazdne")==="1";});});
+  document.getElementById("viVse").addEventListener("click",function(){chks().forEach(function(c){c.checked=c.getAttribute("data-prazdne")==="1";});});
+  document.getElementById("viNic").addEventListener("click",function(){chks().forEach(function(c){c.checked=false;});});
+  document.getElementById("viJenZm").addEventListener("change",function(){var on=this.checked;Array.prototype.forEach.call(mb.querySelectorAll(".viRow"),function(r){r.style.display=(on&&r.getAttribute("data-zm")!=="1")?"none":"";});});
+  document.getElementById("viPot").click();
+  document.getElementById("viUloz").addEventListener("click",function(){
+    var upd={},n=0,ts=Date.now();
+    chks().forEach(function(c){
+      if(!c.checked)return;
+      var v=_VI[+c.getAttribute("data-i")],p=c.getAttribute("data-p"),o=v.o,x=v.x;
+      upd[o.kod+"/"+p]=(x[p]||"").trim();
+      upd[o.kod+"/"+p+"_zdroj"]="web obce"+((x.zdroj&&x.zdroj[0])?": "+x.zdroj[0]:"")+" ("+(x.overeno||"")+")"+(/^potvrzeno/.test(x.jistota||"")?" – zápis z ustavujícího zasedání":"");
+      upd[o.kod+"/upravil"]=_USER.email;upd[o.kod+"/upravil_ts"]=ts;n++;});
+    var msg=document.getElementById("viMsg");
+    if(!n){msg.textContent="Nic není zaškrtnuté.";return;}
+    if(!confirm("Zapsat "+n+" údajů do Firebase?"))return;
+    msg.textContent="Ukládám "+n+"…";
+    FDB.ref("volby_obce").update(upd).then(function(){msg.textContent="✅ Zapsáno "+n+" údajů.";})
+      .catch(function(e){msg.textContent="⚠️ "+(e&&e.message?e.message:e);});
+  });
+}
+document.getElementById("vedeniImp").addEventListener("click",vedeniImpOtevri);
+document.getElementById("vedeniFile").addEventListener("change",function(){if(this.files&&this.files[0])vedeniImpNacti(this.files[0]);});
 document.getElementById("wdStarosty").addEventListener("click",wdStarostyOtevri);
 document.getElementById("zustHrom").addEventListener("click",zustavaHromadne);
 
@@ -4860,7 +4945,7 @@ document.getElementById("acBtn").addEventListener("click",acOpen);
 document.getElementById("acFile").addEventListener("change",onAcFile);
 document.getElementById("kandFile").addEventListener("change",onKandFile);
 document.getElementById("importFile").addEventListener("change",onImportFiles);
-var VERZE="2026-11-11 · v83";
+var VERZE="2026-12-14 · v84";
 try{document.getElementById("verze").textContent="verze "+VERZE;}catch(e){}
 </script>
 </body></html>
