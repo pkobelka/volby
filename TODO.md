@@ -1,6 +1,7 @@
-# Kde jsme skončili (14. 12. 2026, verze v85)
+# Kde jsme skončili (14. 12. 2026, verze v87)
 
 ## Rozděláno ve větvi `claude/loving-wozniak-rfwsst` (zatím ne v `main`)
+- **Detail obce jen pro Volby 2026** (v87): když je zaškrtnutá jen složka Volby 2026 (Kandidátky/Výsledky), detail neukazuje nic z období 2022–26 (kontakty, úřad, účetní, zastupitelstvo 2022, volby 2022, programy). Zobrazí starostu, místostarostu, zastupitelstvo 2026–30, box Volby 2026 (kandidátky + kompaktní výsledky), poznámky, návštěvy. „Vše dohromady“ ukazuje vše jako dřív.
 - **Přehled stavu vedení** (v85): tlačítko 📋 Vedení 2026–30: stav (správce). Tabulka všech obcí
   – starosta / místostarosta 2026–30, odkud údaj je (zápis ustavujícího zasedání / web / Wikidata /
   ručně), nový starosta oproti 2022–26, filtry „chybí“, „k ověření“, „potvrzeno zápisem“. Jen čte.
