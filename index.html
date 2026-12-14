@@ -1322,7 +1322,7 @@ function vedeniImpRender(neznam,nenalezeno){
         "<label><input type='checkbox' class='viChk' data-i='"+i+"' data-p='"+p[0]+"' data-ok='"+(ok?1:0)+"' data-prazdne='"+(cur?0:1)+"'> <b>"+esc(nov)+"</b></label>"+info+"</td>";
     }).join("");
     var url=(x.zdroj&&x.zdroj[0])||x.web||"";
-    h+="<tr class='viRow' data-zm='"+(zm?1:0)+"' style='border-bottom:1px solid #eee;vertical-align:top'><td style='padding:4px'><b>"+esc(o.nazev)+"</b><div style='font-size:.72rem;color:"+(ok?"#2f6b3c":"#a07a1a")+"'>"+(ok?"✅ potvrzeno":"🟡 nepotvrzeno")+"</div></td>"+cells+
+    h+="<tr class='viRow' data-zm='"+(zm?1:0)+"' style='border-bottom:1px solid #eee;vertical-align:top'><td style='padding:4px'><b>"+esc(o.nazev)+"</b><div style='font-size:.72rem;color:"+(ok?"#2f6b3c":"#a07a1a")+"'>"+(ok?"✅ potvrzeno":(/^ze seznamu/.test(x.jistota||"")?"📒 seznam správce":"🟡 nepotvrzeno"))+"</div></td>"+cells+
       "<td style='padding:4px;font-size:.75rem'>"+(url?"<a href='"+esc(url)+"' target='_blank' rel='noopener'>zdroj</a>":"")+(x.poznamka?"<div style='color:#666'>"+esc(x.poznamka)+"</div>":"")+"</td></tr>";
   });
   h+="</table></div>";
@@ -1343,7 +1343,7 @@ function vedeniImpRender(neznam,nenalezeno){
       if(!c.checked)return;
       var v=_VI[+c.getAttribute("data-i")],p=c.getAttribute("data-p"),o=v.o,x=v.x;
       upd[o.kod+"/"+p]=(x[p]||"").trim();
-      upd[o.kod+"/"+p+"_zdroj"]="web obce"+((x.zdroj&&x.zdroj[0])?": "+x.zdroj[0]:"")+" ("+(x.overeno||"")+")"+(/^potvrzeno/.test(x.jistota||"")?" – zápis z ustavujícího zasedání":"");
+      upd[o.kod+"/"+p+"_zdroj"]=(x.zdroj_text?x.zdroj_text:"web obce"+((x.zdroj&&x.zdroj[0])?": "+x.zdroj[0]:""))+" ("+(x.overeno||"")+")"+(/^potvrzeno/.test(x.jistota||"")?" – zápis z ustavujícího zasedání":"");
       upd[o.kod+"/upravil"]=_USER.email;upd[o.kod+"/upravil_ts"]=ts;n++;});
     var msg=document.getElementById("viMsg");
     if(!n){msg.textContent="Nic není zaškrtnuté.";return;}
@@ -1362,6 +1362,7 @@ function vedeniStavStatus(o,pole){
   var z=(o[pole+"_2026_zdroj"]||"");
   if(/ustavuj/i.test(z))return {k:"zapis",t:"✅ zápis ustavujícího zasedání"};
   if(/wikidata/i.test(z))return {k:"nepotv",t:"🟡 Wikidata"};
+  if(/Kontakty_IM/i.test(z))return {k:"nepotv",t:"📒 seznam Kontakty_IM"};
   if(/^web obce/i.test(z))return {k:"nepotv",t:"🟡 web obce"};
   return {k:"rucne",t:"✏️ zadáno ručně"};
 }
@@ -5008,7 +5009,7 @@ document.getElementById("acBtn").addEventListener("click",acOpen);
 document.getElementById("acFile").addEventListener("change",onAcFile);
 document.getElementById("kandFile").addEventListener("change",onKandFile);
 document.getElementById("importFile").addEventListener("change",onImportFiles);
-var VERZE="2026-12-14 · v85";
+var VERZE="2026-12-14 · v86";
 try{document.getElementById("verze").textContent="verze "+VERZE;}catch(e){}
 </script>
 </body></html>
