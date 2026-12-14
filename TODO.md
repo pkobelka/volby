@@ -1,6 +1,10 @@
-# Kde jsme skončili (14. 12. 2026, verze v84)
+# Kde jsme skončili (14. 12. 2026, verze v85)
 
 ## Rozděláno ve větvi `claude/loving-wozniak-rfwsst` (zatím ne v `main`)
+- **Přehled stavu vedení** (v85): tlačítko 📋 Vedení 2026–30: stav (správce). Tabulka všech obcí
+  – starosta / místostarosta 2026–30, odkud údaj je (zápis ustavujícího zasedání / web / Wikidata /
+  ručně), nový starosta oproti 2022–26, filtry „chybí“, „k ověření“, „potvrzeno zápisem“. Jen čte.
+- Import vedení (v84b) se soubor `import_zastupitelstva_2026.json` načte sám z hostingu.
 - **Vedení z webů obcí** (v84): tlačítko 📥 v přehledu (jen správce) načte soubor
   `import_zastupitelstva_2026.json`, ukáže starého a navrhovaného starostu / místostarostu /
   účetní, předzaškrtne jen prázdné potvrzené hodnoty a zapíše do `volby_obce`

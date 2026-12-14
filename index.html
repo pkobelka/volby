@@ -314,6 +314,7 @@ mark{background:#fde68a;color:#5b4708;padding:0 2px;border-radius:3px;}
 <button class="btn ghost small admonly" id="acBtn">💧 Porovnat s AquaControl</button>
 <button class="btn ghost small admonly" id="wdStarosty">👤 Doplnit starosty (Wikidata)</button>
 <button class="btn ghost small admonly" id="zustHrom">↪ Starostové zůstávají</button>
+<button class="btn ghost small admonly" id="vedeniStav">📋 Vedení 2026–30: stav</button>
 <button class="btn ghost small admonly" id="vedeniImp">📥 Vedení z webů obcí (JSON)</button>
 <input type="file" id="vedeniFile" accept=".json,application/json" style="display:none" />
 <input type="file" id="vxFile" accept=".xml,.zip,application/xml,text/xml" style="display:none" />
@@ -1352,6 +1353,63 @@ function vedeniImpRender(neznam,nenalezeno){
       .catch(function(e){msg.textContent="⚠️ "+(e&&e.message?e.message:e);});
   });
 }
+
+// Přehled stavu vedení 2026–2030: kdo už má starostu / místostarostu, odkud údaj je
+// a co ještě zbývá zjistit nebo ověřit. Jen čte, nic nezapisuje.
+function vedeniStavStatus(o,pole){
+  var v=(o[pole+"_2026"]||"").trim();
+  if(!v)return {k:"chybi",t:"chybí"};
+  var z=(o[pole+"_2026_zdroj"]||"");
+  if(/ustavuj/i.test(z))return {k:"zapis",t:"✅ zápis ustavujícího zasedání"};
+  if(/wikidata/i.test(z))return {k:"nepotv",t:"🟡 Wikidata"};
+  if(/^web obce/i.test(z))return {k:"nepotv",t:"🟡 web obce"};
+  return {k:"rucne",t:"✏️ zadáno ručně"};
+}
+function vedeniStavOtevri(){
+  if(!_SPRAVCE)return;
+  var mb=document.getElementById("mbody");
+  var rows=OBCE.slice().sort(function(a,b){return a.nazev.localeCompare(b.nazev,"cs");}).map(function(o){
+    var s1=vedeniStavStatus(o,"starosta"),s2=vedeniStavStatus(o,"mistostarosta");
+    var nov="";
+    if(o.starosta_2026&&o.starosta)nov=fold(o.starosta_2026)===fold(o.starosta)?"stejný":"nový";
+    return {o:o,s1:s1,s2:s2,nov:nov};
+  });
+  var chybiSt=rows.filter(function(r){return r.s1.k==="chybi";}).length;
+  var chybiMi=rows.filter(function(r){return r.s2.k==="chybi";}).length;
+  var zap=rows.filter(function(r){return r.s1.k==="zapis";}).length;
+  var nepo=rows.filter(function(r){return r.s1.k==="nepotv"||r.s1.k==="rucne";}).length;
+  var novych=rows.filter(function(r){return r.nov==="nový";}).length;
+  var h="<h2>📋 Vedení 2026–30: stav</h2>"+
+    "<p class='msg'>Obcí: <b>"+rows.length+"</b> · starosta zadán: <b>"+(rows.length-chybiSt)+"</b> (z toho zápisem potvrzeno <b>"+zap+"</b>, nepotvrzeno <b>"+nepo+"</b>) · starosta chybí: <b>"+chybiSt+"</b> · místostarosta chybí: <b>"+chybiMi+"</b> · nový starosta oproti 2022–26: <b>"+novych+"</b>.</p>"+
+    "<div style='margin:6px 0'><label style='font-size:.85rem'>Zobrazit: <select id='vsFiltr'>"+
+    "<option value='vse'>všechny obce</option><option value='chybiSt'>chybí starosta</option><option value='chybiMi'>chybí místostarosta</option>"+
+    "<option value='zkont'>k ověření (nepotvrzeno / ručně)</option><option value='zapis'>potvrzeno zápisem</option><option value='novy'>nový starosta</option></select></label> "+
+    "<span id='vsPocet' class='msg'></span></div>"+
+    "<div style='overflow:auto'><table style='width:100%;border-collapse:collapse;font-size:.85rem'><tr style='text-align:left;border-bottom:2px solid #ddd'>"+
+    "<th style='padding:4px'>Obec</th><th style='padding:4px'>Starosta 2026–30</th><th style='padding:4px'>Místostarosta 2026–30</th><th style='padding:4px'>Proti 2022–26</th><th style='padding:4px'>Web</th></tr>"+
+    rows.map(function(r,i){var o=r.o;
+      function bunka(jm,st){return "<td style='padding:4px'>"+(jm?esc(jm):"<span style='color:#b5453a'>—</span>")+"<div style='font-size:.72rem;color:#667'>"+esc(st.t)+"</div></td>";}
+      return "<tr class='vsRow' data-i='"+i+"' style='border-bottom:1px solid #eee;vertical-align:top'><td style='padding:4px'><a href='#' class='vsObec' data-i='"+i+"'><b>"+esc(o.nazev)+"</b></a></td>"+
+        bunka(o.starosta_2026,r.s1)+bunka(o.mistostarosta_2026,r.s2)+
+        "<td style='padding:4px;font-size:.78rem;color:"+(r.nov==="nový"?"#b5453a":"#667")+"'>"+(r.nov==="nový"?"nový starosta":r.nov==="stejný"?"stejný":"—")+(o.starosta?"<div style='color:#889'>"+esc(o.starosta)+"</div>":"")+"</td>"+
+        "<td style='padding:4px;font-size:.78rem'>"+(o.web?"<a href='"+esc(/^https?:/.test(o.web)?o.web:"https://"+o.web)+"' target='_blank' rel='noopener'>web</a>":"")+"</td></tr>";}).join("")+
+    "</table></div>";
+  mb.innerHTML=h;
+  document.getElementById("modal").classList.add("show");
+  function filtr(){
+    var f=document.getElementById("vsFiltr").value,n=0;
+    Array.prototype.forEach.call(mb.querySelectorAll(".vsRow"),function(tr){
+      var r=rows[+tr.getAttribute("data-i")];
+      var ok=f==="vse"||(f==="chybiSt"&&r.s1.k==="chybi")||(f==="chybiMi"&&r.s2.k==="chybi")||
+        (f==="zkont"&&(r.s1.k==="nepotv"||r.s1.k==="rucne"||r.s2.k==="nepotv"||r.s2.k==="rucne"))||
+        (f==="zapis"&&r.s1.k==="zapis")||(f==="novy"&&r.nov==="nový");
+      tr.style.display=ok?"":"none";if(ok)n++;});
+    document.getElementById("vsPocet").textContent=n+" obcí";
+  }
+  document.getElementById("vsFiltr").addEventListener("change",filtr);filtr();
+  Array.prototype.forEach.call(mb.querySelectorAll(".vsObec"),function(a){a.addEventListener("click",function(e){e.preventDefault();openModal(rows[+a.getAttribute("data-i")].o);});});
+}
+document.getElementById("vedeniStav").addEventListener("click",vedeniStavOtevri);
 document.getElementById("vedeniImp").addEventListener("click",vedeniImpOtevri);
 document.getElementById("vedeniFile").addEventListener("change",function(){if(this.files&&this.files[0])vedeniImpNacti(this.files[0]);});
 document.getElementById("wdStarosty").addEventListener("click",wdStarostyOtevri);
@@ -4950,7 +5008,7 @@ document.getElementById("acBtn").addEventListener("click",acOpen);
 document.getElementById("acFile").addEventListener("change",onAcFile);
 document.getElementById("kandFile").addEventListener("change",onKandFile);
 document.getElementById("importFile").addEventListener("change",onImportFiles);
-var VERZE="2026-12-14 · v84b";
+var VERZE="2026-12-14 · v85";
 try{document.getElementById("verze").textContent="verze "+VERZE;}catch(e){}
 </script>
 </body></html>
