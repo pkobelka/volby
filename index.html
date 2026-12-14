@@ -1273,21 +1273,26 @@ function wdRender(){
 var _VI=[];
 function vedeniImpOtevri(){
   if(!_SPRAVCE)return;
-  document.getElementById("vedeniFile").value="";
-  document.getElementById("vedeniFile").click();
+  // nejdřív zkusí soubor nasazený vedle aplikace; když tam není, nabídne výběr ze souboru
+  fetch("import_zastupitelstva_2026.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.text();})
+    .then(function(t){vedeniImpZTextu(t);})
+    .catch(function(){document.getElementById("vedeniFile").value="";document.getElementById("vedeniFile").click();});
 }
 function vedeniImpNacti(file){
   var rd=new FileReader();
-  rd.onload=function(){
-    var d;try{d=JSON.parse(rd.result);}catch(e){alert("Soubor není platný JSON.");return;}
+  rd.onload=function(){vedeniImpZTextu(rd.result);};
+  rd.readAsText(file,"utf-8");
+}
+function vedeniImpZTextu(text){
+  {
+    var d;try{d=JSON.parse(text);}catch(e){alert("Soubor není platný JSON.");return;}
     var arr=d&&d.obce;if(!arr||!arr.length){alert("V souboru nejsou žádné obce.");return;}
     var byKod={};OBCE.forEach(function(o){byKod[o.kod]=o;});
     _VI=[];var neznam=[];
     arr.forEach(function(x){var o=byKod[String(x.kod)];if(!o){neznam.push(x.nazev||x.kod);return;}_VI.push({o:o,x:x});});
     _VI.sort(function(a,b){return a.o.nazev.localeCompare(b.o.nazev,"cs");});
     vedeniImpRender(neznam,d.nenalezeno||[]);
-  };
-  rd.readAsText(file,"utf-8");
+  }
 }
 function vedeniImpRender(neznam,nenalezeno){
   var mb=document.getElementById("mbody");
@@ -4945,7 +4950,7 @@ document.getElementById("acBtn").addEventListener("click",acOpen);
 document.getElementById("acFile").addEventListener("change",onAcFile);
 document.getElementById("kandFile").addEventListener("change",onKandFile);
 document.getElementById("importFile").addEventListener("change",onImportFiles);
-var VERZE="2026-12-14 · v84";
+var VERZE="2026-12-14 · v84b";
 try{document.getElementById("verze").textContent="verze "+VERZE;}catch(e){}
 </script>
 </body></html>
