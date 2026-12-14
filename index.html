@@ -147,6 +147,14 @@ mark{background:#fde68a;color:#5b4708;padding:0 2px;border-radius:3px;}
 .secedit{cursor:pointer;user-select:none;margin-left:auto;}
 .navdel{cursor:pointer;color:#a8482f;margin-left:6px;}
 .navexport{cursor:pointer;color:var(--zelena);text-decoration:underline;font-weight:600;}
+.v26box{padding:6px 10px 10px}
+.v26sum{font-size:.85rem;color:#556;margin:8px 0 2px}
+.v26k{border:1px solid #e9ede4;border-radius:8px;background:#fff;padding:7px 10px;margin-top:6px}
+.v26h{display:flex;justify-content:space-between;gap:8px;font-size:.9rem;color:var(--zelena-tmava)}
+.v26h span{white-space:nowrap;font-weight:600}
+.v26b{height:5px;background:#e9ede4;border-radius:3px;margin:5px 0}
+.v26b i{display:block;height:100%;background:var(--zelena);border-radius:3px}
+.v26w{font-size:.8rem;color:#445}
 .kstr{border:1px solid #e9ede4;border-radius:8px;background:#fff;padding:8px 10px;margin-top:8px;}
 .kstr .khdr{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;font-weight:700;color:var(--zelena-tmava);font-size:.9rem;}
 .kstr .kc{background:var(--zelena);color:#fff;border-radius:6px;padding:1px 7px;font-size:.78rem;font-weight:700;}
@@ -2107,6 +2115,27 @@ function link(val,kind){
   if(kind==="web"){var u=val.indexOf("http")===0?val:"https://"+val;return "<a href='"+esc(u)+"' target='_blank' rel='noopener'>"+esc(val)+"</a>";}
   return esc(val);
 }
+function vol26HTML(o){
+  var v=vysledkyV(o,"2026"),k26=o.kandidati_2026||[],s26=o.strany_2026||[],h="";
+  var n=s26.length||o.pocet_stran_2026||0;
+  if(k26.length||s26.length) h+=det("Kandidátky ("+(n?n+" "+pl(n,"strana","strany","stran"):"")+(k26.length?(n?" / ":"")+k26.length+" "+pl(k26.length,"kandidát","kandidáti","kandidátů"):"")+")","",kandListHTML(o),_OPENKAND||fKdo==="k26"||(!!_Q&&matchArr(k26,_Q)));
+  var zv=zvoleniV(o,"2026");
+  if(v&&v.strany&&v.strany.length){
+    var inf=[];if(v.mandatu)inf.push(v.mandatu+" "+pl(v.mandatu,"mandát","mandáty","mandátů"));
+    if(v.ucast!=null&&v.ucast!=="")inf.push("účast "+vfmt(+v.ucast,2).replace(/\s*%$/,"")+" %");
+    if(v.volici)inf.push("voliči "+v.volici);
+    h+="<div class='v26sum'>Výsledky"+(inf.length?" · "+inf.join(" · "):"")+" "+secPencil("vysledky26")+"</div>";
+    v.strany.forEach(function(st){
+      var w=zv.filter(function(z){return (z.c!=null&&z.c===st.c)||z.strana===st.nazev;}).map(function(z){
+        var pr=String(z.jmeno||"").replace(/^(?:(?:Ing|Mgr|Bc|MUDr|JUDr|PhDr|RNDr|Ph\.?D|DiS|MBA|et|Dr)\.?\s*)+/i,"").split(/\s+/);
+        return (pr.length>1?pr[pr.length-1]:pr[0])+(z.hlasy?" "+z.hlasy:"");}).join(" · ");
+      var pc=parseFloat(String(st.proc).replace(",","."))||0;
+      h+="<div class='v26k'><div class='v26h'><b>"+hl(st.nazev||"",_Q)+"</b><span>"+(st.proc!=null&&st.proc!==""?String(st.proc).replace(".",",")+" %":"")+(st.mandaty!=null&&st.mandaty!==""?" · "+st.mandaty+" mand.":"")+"</span></div>"+
+        "<div class='v26b'><i style='width:"+Math.min(100,pc)+"%'></i></div>"+(w?"<div class='v26w'>"+esc(w)+"</div>":"")+"</div>";
+    });
+  }else h+="<div class='v26sum'>Výsledky · zatím nezadány "+secPencil("vysledky26")+"</div>";
+  return "<div class='volbyobal v26box'><div class='sekce'>🗳️ Volby 2026</div>"+h+"</div>";
+}
 function zastList(val,e){return (val&&val.length)?"<ul class='zast'>"+val.map(function(x){return "<li>"+hl(x,_Q)+zamTag(x)+"</li>";}).join("")+"</ul>":"<span class='prazdne'>"+e+"</span>";}
 function viewRow(lbl,val,kind){return "<div class='r'><b>"+lbl+"</b><span>"+link(val,kind)+"</span></div>";}
 function viewRowHL(lbl,val){return "<div class='r'><b>"+lbl+"</b><span>"+(val?hl(val,_Q):"<span class='prazdne'>— k doplnění —</span>")+"</span></div>";}
@@ -2633,7 +2662,7 @@ function vitez(v){
 function vysledkyShrnuti(v){
   if(!v)return "";
   var w=vitez(v);
-  return [v.ucast!=null?"účast "+vfmt(v.ucast,2)+" %":"",
+  return [v.ucast!=null?"účast "+vfmt(+v.ucast,2)+" %":"",
           v.mandatu?v.mandatu+" "+pl(v.mandatu,"mandát","mandáty","mandátů"):"",
           w?"nejvíc hlasů: "+w.nazev+(w.mandaty!=null?" ("+w.mandaty+")":""):""].filter(Boolean).join(" · ");
 }
@@ -2676,7 +2705,7 @@ function vysledkyHTML(o,rok){
     return "<span class='prazdne'>— nenačteno (ťukni ✏️ a vlož tabulku z volby.cz, nebo 📊 Výsledky voleb dole za celý okres) —</span>";
   var h="<div class='r'><b>Souhrn</b><span>"+
     (v.mandatu?"zastupitelstvo <b>"+v.mandatu+"</b> "+pl(v.mandatu,"člen","členové","členů")+" · ":"")+
-    (v.ucast!=null?"účast <b>"+vfmt(v.ucast,2)+" %</b> · ":"")+
+    (v.ucast!=null?"účast <b>"+vfmt(+v.ucast,2)+" %</b> · ":"")+
     (v.volici!=null?"voliči "+vfmt(v.volici)+" · ":"")+
     (v.platne!=null?"platné hlasy "+vfmt(v.platne):"")+
     (v.okrsky?" · okrsky "+(v.okrsky_zpr!=null?v.okrsky_zpr:"?")+"/"+v.okrsky:"")+"</span></div>";
@@ -2985,7 +3014,7 @@ function vxRender(){
       chybi.slice(0,15).map(function(o){return esc(o.nazev);}).join(", ")+(chybi.length>15?" …":"")+"</div>":"")+
     "<table class='vtab'><thead><tr><th>Obec</th><th>Účast</th><th>Okrsky</th><th>Mand.</th><th>Strany</th><th>Zvol.</th></tr></thead><tbody>"+
     kody.map(function(k){var x=r.byKod[k], v=x.v;
-      return "<tr><td>"+esc(x.o.nazev)+"</td><td class='c'>"+(v.ucast!=null?vfmt(v.ucast,2)+" %":"—")+"</td>"+
+      return "<tr><td>"+esc(x.o.nazev)+"</td><td class='c'>"+(v.ucast!=null?vfmt(+v.ucast,2)+" %":"—")+"</td>"+
         "<td class='c'>"+(v.okrsky?(v.okrsky_zpr!=null?v.okrsky_zpr:"?")+"/"+v.okrsky:"—")+"</td>"+
         "<td class='c'>"+(v.mandatu||"—")+"</td><td class='c'>"+v.strany.length+"</td>"+
         "<td class='c'>"+((v.zvoleni||[]).length||"—")+"</td></tr>";}).join("")+"</tbody></table>"+
@@ -3045,21 +3074,28 @@ function renderModal(){
       "<div class='hint'>Návštěva na řádek: <b>15.02.2026 14:30 — text</b> (čas nepovinný). Nabídne 📅 export do kalendáře.</div>";
   }else{
     var pz=function(v){return v?hl(v,_Q)+zamTag(v):"<span class='prazdne'>—</span>";};
+    var j26=(fKdo==="k26"||fKdo==="v26");
+    var z26v=(o.zastupitelstvo_2026&&o.zastupitelstvo_2026.length)?o.zastupitelstvo_2026:zvoleniV(o,"2026").map(function(z){return z.jmeno;});
     body=head+"<div class='r'><b>💧 Vodovod</b><span>"+(o.provozovano||o.provozovatel?esc(vodovodText(o)):"<span class='prazdne'>neuveden</span>")+
       " <span class='secedit' data-sec='provozovatel' title='Upravit'>✏️</span></span></div>"+
       "<div class='r'><b>🚰 Kanalizace</b><span>"+esc(kanalText(o))+(o.kanal?"":" <span style='color:#999;font-size:.8rem'>(stejně jako vodovod)</span>")+
       ((o.kanal==="jiny"||o.kanal==="obec")&&o.kanal_osoba?"<br><span style='font-size:.85rem;color:#555'>oprávněná osoba: "+esc(o.kanal_osoba)+"</span>":"")+
       " <span class='secedit' data-sec='provozovatel' title='Upravit'>✏️</span></span></div>"+
       det("💧 Ceny vody","<span id='cenySum'>"+esc(cenaSouhrn(o.kod))+"</span>","<div id='cenyBox'>"+cenyDetailHTML(o.kod)+"</div>",false)+
-      "<div class='sekce'>Vedení obce <span class='obd'>· období 2026–2030</span></div>"+
-      det("Starosta 2026–2030",o.starosta_2026?pz(o.starosta_2026)+zrusBtn("starosta"):zustavaBtn(o,"starosta"),viewRow("Telefon",o.starosta_2026_tel,"tel")+viewRow("E-mail",o.starosta_2026_email,"email"),!!o.starosta_2026)+
-      det("Místostarosta 2026–2030",o.mistostarosta_2026?pz(o.mistostarosta_2026)+zrusBtn("mistostarosta")+" "+vyberZvol(o,"mistostarosta","",o.mistostarosta_2026+","+(o.starosta_2026||"")):zustavaBtn(o,"mistostarosta"),viewRow("Telefon",o.mistostarosta_2026_tel,"tel")+viewRow("E-mail",o.mistostarosta_2026_email,"email"),false)+
-      "<div class='sekce'>Kontakty <span class='obd'>· období 2022–2026</span></div>"+
-      det("Starosta",pz(o.starosta),viewRow("Telefon",o.starosta_tel,"tel")+viewRow("E-mail",o.starosta_email,"email"),true)+
+      "<div class='sekce'>Vedení obce <span class='obd'>· 2026–2030</span></div>"+
+      det("Starosta",o.starosta_2026?pz(o.starosta_2026)+zrusBtn("starosta"):zustavaBtn(o,"starosta"),viewRow("Telefon",o.starosta_2026_tel,"tel")+viewRow("E-mail",o.starosta_2026_email,"email"),!!o.starosta_2026)+
+      det("Místostarosta",o.mistostarosta_2026?pz(o.mistostarosta_2026)+zrusBtn("mistostarosta")+" "+vyberZvol(o,"mistostarosta","",o.mistostarosta_2026+","+(o.starosta_2026||"")):zustavaBtn(o,"mistostarosta"),viewRow("Telefon",o.mistostarosta_2026_tel,"tel")+viewRow("E-mail",o.mistostarosta_2026_email,"email"),false)+
+      (j26?
+        det("Zastupitelstvo 2026–2030"+(z26v.length?" ("+z26v.length+")":""),"",zastList(z26v,"— k doplnění —"),false)
+      :
+      "<div class='sekce'>Kontakty <span class='obd'>· období 2022–2026</span></div>"+      det("Starosta",pz(o.starosta),viewRow("Telefon",o.starosta_tel,"tel")+viewRow("E-mail",o.starosta_email,"email"),true)+
       det("Místostarosta",pz(o.mistostarosta),viewRow("Telefon",o.mistostarosta_tel,"tel")+viewRow("E-mail",o.mistostarosta_email,"email"),false)+
       det("Úřad",esc(o.email||o.tel||""),viewRow("E-mail",o.email,"email")+viewRow("Telefon",o.tel,"tel")+viewRow("Web",o.web,"web")+viewRow("Adresa",o.adresa)+"<div class='r'><b>VF (fakturace)</b><span>"+vfList(o.vf)+"</span></div>",false)+
       det("Účetní",pz(o.ucetni),viewRow("Telefon",o.ucetni_tel,"tel")+viewRow("E-mail",o.ucetni_email,"email"),false)+
-      det("Zastupitelstvo"+(z22.length?" ("+z22.length+")":""),"",zastList(z22,"— k doplnění —"),false);
+      det("Zastupitelstvo"+(z22.length?" ("+z22.length+")":""),"",zastList(z22,"— k doplnění —"),false));
+    if(j26){
+      body+=vol26HTML(o);
+    }else{
     var v22=o.vysledky_2022, s22=kstrany(o,"2022"), k22=kjmena(o,"2022"), v26=o.vysledky_2026;
     // vse z voleb 2022 a 2026 je v jedne slozce, at detail neni tak dlouhy
     var vol="", volOtevrit=false, o22=fKdo==="v22", ok22=fKdo==="k22";
@@ -3088,6 +3124,7 @@ function renderModal(){
     // slozka Voleb je vzdy zabalena; sama se otevre jen pri hledani, kdyz uvnitr neco sedi
     volOtevrit=!!_Q&&(o26||(otevritKand&&(k26.length||s26.length))||(fKdo==="k22"&&matchArr(k22,_Q))||(fKdo==="v22"&&matchStrany2022(o,_Q)));
     body+="<div class='volbyobal'>"+det("🗳️ Volby 2022 a 2026","<span style='font-size:.8rem;color:#889'>výsledky · kandidátky · programy</span>",vol,volOtevrit)+"</div>";
+    }
     if(o.rada&&o.rada.length) body+=det("Městská rada ("+o.rada.length+")","",listUL(o.rada),false);
     if(o.terminy&&o.terminy.length) body+=det("Termíny zastupitelstev","",listCal(o.terminy,"Zastupitelstvo "+o.nazev,o.nazev),false);
     var pzN=pzObce(o.kod).length;
@@ -5009,7 +5046,7 @@ document.getElementById("acBtn").addEventListener("click",acOpen);
 document.getElementById("acFile").addEventListener("change",onAcFile);
 document.getElementById("kandFile").addEventListener("change",onKandFile);
 document.getElementById("importFile").addEventListener("change",onImportFiles);
-var VERZE="2026-12-14 · v86";
+var VERZE="2026-12-14 · v87";
 try{document.getElementById("verze").textContent="verze "+VERZE;}catch(e){}
 </script>
 </body></html>
