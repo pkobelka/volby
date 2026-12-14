@@ -1,4 +1,13 @@
-# Kde jsme skončili (12. 10. 2026, verze v45)
+# Kde jsme skončili (14. 12. 2026, verze v84)
+
+## Rozděláno ve větvi `claude/loving-wozniak-rfwsst` (zatím ne v `main`)
+- **Vedení z webů obcí** (v84): tlačítko 📥 v přehledu (jen správce) načte soubor
+  `import_zastupitelstva_2026.json`, ukáže starého a navrhovaného starostu / místostarostu /
+  účetní, předzaškrtne jen prázdné potvrzené hodnoty a zapíše do `volby_obce`
+  (`starosta_2026`, `mistostarosta_2026`, `ucetni`, `*_zdroj`). Soubor vznikl procházením
+  webů obcí (89 ze 121, z toho 20 potvrzeno zápisem z ustavujícího zasedání); zbývá
+  doplnit ~32 obcí ručně, seznam je v souboru (`nenalezeno`) a v `.md`.
+- `domeny_obci.txt` a `weby_obci_risy.json`: weby obcí z RISY (pole `web` v obcích).
 
 ## Hotové a nasazené v `main`
 - **Objem fakturace** (v79): ve `volby_ceny/<kod>/<rok>` pole `m_vf_dom`, `m_vf_ost`,

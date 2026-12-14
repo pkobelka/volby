@@ -1,0 +1,1415 @@
+{
+ "vytvoreno": "2026-12-14",
+ "popis": "Návrh doplnění vedení obcí po volbách 2026. Nepsat do Firebase bez kontroly. Pole odpovídají volby_obce: starosta_2026, mistostarosta_2026, ucetni.",
+ "obce": [
+  {
+   "kod": "572560",
+   "nazev": "Banín",
+   "web": "https://www.banin.cz",
+   "starosta_2026": "Lubomír Šmerda",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.banin.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "577774",
+   "nazev": "Benátky",
+   "web": "https://obecbenatky.cz",
+   "starosta_2026": "Ladislav Zandler",
+   "mistostarosta_2026": "Ing. arch. Václav Machů",
+   "ucetni": "Zuzana Havranová",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://obecbenatky.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "574309",
+   "nazev": "Bezděčí u Trnávky",
+   "web": "https://www.bezdeci-unerazka.cz",
+   "starosta_2026": "Petra Klíčová",
+   "mistostarosta_2026": "Olga Friedlová",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.bezdeci-unerazka.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "577812",
+   "nazev": "Bohuňov",
+   "web": "https://www.obecbohunov.cz",
+   "starosta_2026": "Ing. Zdeňka Koudelková",
+   "mistostarosta_2026": "Andrea Štrofová",
+   "ucetni": "Milada Kosová",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecbohunov.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "577821",
+   "nazev": "Bohuňovice",
+   "web": "https://www.bohunovice.net",
+   "starosta_2026": "Jan Vaňous",
+   "mistostarosta_2026": "Martin Čejka",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.bohunovice.net/sites/default/files/2026-11/20261104-zapis-ustavujici-zasedani.pdf"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Zápis 4. 11. 2026. Nový starosta (dosavadní starosta byl Jaromír Gregor).",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572632",
+   "nazev": "Borušov",
+   "web": "https://www.borusov.cz",
+   "starosta_2026": "Lenka Šedá",
+   "mistostarosta_2026": "Pavel Pernica",
+   "ucetni": "Radek Růžička",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.borusov.cz/popis-uradu"
+   ],
+   "jistota": "z webu obce, po volbách potvrzeno (uvedeno období 2026–2030)",
+   "poznamka": "Stránka „Zastupitelstvo 2026–2030“. Účetní z kontaktů (nejisté přiřazení).",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "577863",
+   "nazev": "Brněnec",
+   "web": "https://obec.brnenec.cz",
+   "starosta_2026": "Eva Kozáková",
+   "mistostarosta_2026": "Bc. Zdeněk Pařil",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://obec.brnenec.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572586",
+   "nazev": "Bělá nad Svitavou",
+   "web": "https://www.obec-bela.cz",
+   "starosta_2026": "Jiří Jílek",
+   "mistostarosta_2026": "Václav Havlů",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obec-bela.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "505391",
+   "nazev": "Bělá u Jevíčka",
+   "web": "https://www.belaujev.net",
+   "starosta_2026": "Petr Nárožný",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.belaujev.net"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "577871",
+   "nazev": "Březina",
+   "web": "https://www.obecbrezina.com",
+   "starosta_2026": "Václav Slechan",
+   "mistostarosta_2026": "Richard Nárožný",
+   "ucetni": "Blanka Janíčková",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecbrezina.com/file.php?nid=6961&oid=14092432"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Usnesení č. 5/2026 ze dne 9. 11. 2026 (sken, přečteno OCR). Účetní z webu.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572250",
+   "nazev": "Březinky",
+   "web": "https://www.brezinky.cz",
+   "starosta_2026": "David Hader",
+   "mistostarosta_2026": "Jana Hofmanová",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.brezinky.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Na stránce je i Žaneta Haderová jako místostarostka, ověřit.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "505145",
+   "nazev": "Březová nad Svitavou",
+   "web": "https://www.brezova.cz",
+   "starosta_2026": "Markéta Slezáčková",
+   "mistostarosta_2026": "Petra Břoušková",
+   "ucetni": "Ivana Škrancová",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.brezova.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572730",
+   "nazev": "Chmelík",
+   "web": "https://www.obecchmelik.cz",
+   "starosta_2026": "František Kunart",
+   "mistostarosta_2026": "Lukáš Vopařil",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecchmelik.cz/soubory-dl/usneseni-zastupitelstva-obce-chmelik-c-.1-2026.pdf"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Usnesení č. 1/2026 ze dne 3. 11. 2026. Obě funkce zůstávají stejné jako před volbami. Složení zastupitelstva na webu nenalezeno.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578096",
+   "nazev": "Chornice",
+   "web": "https://www.obecchornice.cz",
+   "starosta_2026": "Jiří Slabý",
+   "mistostarosta_2026": "Tomáš Kraus",
+   "ucetni": "Jana Vyroubalová, DiS.",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecchornice.cz"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Usnesení č. 6/2026 ze dne 2. 11. 2026 (OCR): uvolněný starosta, neuvolněný místostarosta. Účetní z webu.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578118",
+   "nazev": "Chotovice",
+   "web": "https://www.chotovice.info",
+   "starosta_2026": "Bc. et Bc. Michal Sokol",
+   "mistostarosta_2026": "Ing. Václav Tměj",
+   "ucetni": "",
+   "zastupitele_2026": [
+    "Bc. et Bc. Michal Sokol",
+    "Ing. Václav Tměj",
+    "Ing. Pavel Boštík",
+    "Petr Švec",
+    "Jiří Sádecký",
+    "Lenka Tmějová",
+    "Bc. Nikola Sokolová, DiS.",
+    "Bc. Barbora Víchová",
+    "Jan Buben"
+   ],
+   "zdroj": [
+    "https://www.chotovice.info/soubory-deska/zapis-04-11-2026.pdf",
+    "https://www.chotovice.info/obecni-urad/kontakt/"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Zápis ze zasedání 4. 11. 2026 (volí starostou a místostarostou). Seznam zastupitelů ze stránky Kontakt (finanční výbor: Boštík, kontrolní: Švec).",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578100",
+   "nazev": "Chotěnov",
+   "web": "https://www.chotenov.cz",
+   "starosta_2026": "Bc. Marie Horáková",
+   "mistostarosta_2026": "Václav Kopecký, Lada Stuchlá",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.chotenov.cz/soubory-deska/usneseni-ustavujiciho-zastupitelstva.pdf"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Dva místostarostové. Usnesení ustavujícího zastupitelstva.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578126",
+   "nazev": "Chrastavec",
+   "web": "https://www.obecchrastavec.cz",
+   "starosta_2026": "",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecchrastavec.cz/obecni-urad"
+   ],
+   "jistota": "nenalezeno",
+   "poznamka": "Web uvádí jen telefony (starosta 734 489 457, místostarosta 604 490 689, účetní 737 155 926), jména ne.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "577995",
+   "nazev": "Dolní Újezd",
+   "web": "https://www.dolniujezd.cz",
+   "starosta_2026": "Miloš Vrabec",
+   "mistostarosta_2026": "Ing. Stanislav Hladík",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.dolniujezd.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Stránka je nadepsána „Nové zastupitelstvo obce“, pravděpodobně po volbách. Ověřit.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572683",
+   "nazev": "Dětřichov u Moravské Třebové",
+   "web": "https://www.detrichovumt.cz",
+   "starosta_2026": "Jan Schiller",
+   "mistostarosta_2026": "Michal Janků",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.detrichovumt.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Shoduje se se zápisem z roku 2022. Ověřit po volbách.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "577961",
+   "nazev": "Dětřichov u Svitav",
+   "web": "https://www.obecdetrichov.cz",
+   "starosta_2026": "Tomáš Mrštný",
+   "mistostarosta_2026": "Tomáš Klika",
+   "ucetni": "Jana Němcová",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecdetrichov.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572284",
+   "nazev": "Hartinkov",
+   "web": "https://hartinkov.cz",
+   "starosta_2026": "Michal Sedláček",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://hartinkov.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578053",
+   "nazev": "Horky",
+   "web": "https://www.horkyulitomysle.cz",
+   "starosta_2026": "Josef Pechanec",
+   "mistostarosta_2026": "Renata Zahradníková, Radek Sokol",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.horkyulitomysle.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "1. místostarostka Zahradníková, 2. místostarosta Sokol.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572365",
+   "nazev": "Horní Újezd",
+   "web": "https://www.horniujezd.cz",
+   "starosta_2026": "Mgr. Marie Janoušková",
+   "mistostarosta_2026": "František Krejsa",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.horniujezd.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578142",
+   "nazev": "Janůvky",
+   "web": "https://www.obecjanuvky.cz",
+   "starosta_2026": "Ladislav Příhonský",
+   "mistostarosta_2026": "Jan Otáhal",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecjanuvky.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578151",
+   "nazev": "Jaroměřice",
+   "web": "https://www.jaromerice.cz",
+   "starosta_2026": "Mgr. Iveta Glocová",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.jaromerice.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Jen starostka z podpisu.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578169",
+   "nazev": "Jarošov",
+   "web": "https://www.obecjarosov.cz",
+   "starosta_2026": "Martin Olbrich",
+   "mistostarosta_2026": "Jan Lněnička",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecjarosov.cz/soubory/zasedani/ustavujici-zasedani-obecniho-zastupitelstva-3.11.2026.pdf"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Zápis z ustavujícího zasedání 3. 11. 2026, hlasování 6:0:1. Předsedající byl dosavadní starosta Olbrich, takže starosta zůstává. Seznam všech zastupitelů je v PDF, neextrahován.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572713",
+   "nazev": "Javorník",
+   "web": "https://www.svitavskoweb.cz",
+   "starosta_2026": "Bc. Josef Jurík",
+   "mistostarosta_2026": "Milan Čechal",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.svitavskoweb.cz/javornik/"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Zápis z ustavujícího zasedání 4. 11. 2026 (OCR, příjmení starosty přečteno jako „Juříka“, ověřit v PDF). Hlasování 6:3.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578185",
+   "nazev": "Jedlová",
+   "web": "https://www.jedlova.com",
+   "starosta_2026": "Radomil Horníček",
+   "mistostarosta_2026": "Ing. David Veselý",
+   "ucetni": "Jana Jančíková",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.jedlova.com"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578215",
+   "nazev": "Kamenná Horka",
+   "web": "https://www.obeckamennahorka.cz",
+   "starosta_2026": "Lucie Podborská",
+   "mistostarosta_2026": "Lucie Bartošová",
+   "ucetni": "Marie Rubínová",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obeckamennahorka.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572748",
+   "nazev": "Karle",
+   "web": "https://www.svitavskoweb.cz",
+   "starosta_2026": "Petr Nevrkla",
+   "mistostarosta_2026": "Bc. Jonáš Ingr",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.svitavskoweb.cz/karle/"
+   ],
+   "jistota": "z webu obce, po volbách potvrzeno (uvedeno období 2026–2030)",
+   "poznamka": "Stránka „Zastupitelstvo obce Karle pro volební období 2026–2030“.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "589594",
+   "nazev": "Kladky",
+   "web": "https://www.obeckladky.cz",
+   "starosta_2026": "Jiří Křeček",
+   "mistostarosta_2026": "Ing. Josef Hofman",
+   "ucetni": "Daniela Večeřová / Kateřina Navrátilová (účetní, matrikářka)",
+   "zastupitele_2026": [
+    "Jiří Křeček",
+    "Ing. Josef Hofman",
+    "Miroslav Poulíček",
+    "Martin Kubálek",
+    "Ludmila Trundová",
+    "Jitka Serynová",
+    "Jan Kořenovský"
+   ],
+   "zdroj": [
+    "https://www.obeckladky.cz/obecni-urad/zastupitelstvo/"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Stránka Zastupitelstvo, datum aktualizace není vidět. Zápis z ustavujícího zasedání nenalezen. Zkontrolovat, zda jde o stav po volbách. Okres Prostějov.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578231",
+   "nazev": "Koclířov",
+   "web": "https://www.koclirov.cz",
+   "starosta_2026": "Jiří Tesař",
+   "mistostarosta_2026": "Martin Večerek",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.koclirov.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578258",
+   "nazev": "Korouhev",
+   "web": "https://www.obeckorouhev.cz",
+   "starosta_2026": "Radek Novotný",
+   "mistostarosta_2026": "Ladislav Filipi",
+   "ucetni": "Bc. Ludmila Uhliariková",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://obeckorouhev.cz/formular/zapis-z-ustavujiciho-zastupitelstva-3-11-2026.pdf"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Zápis z ustavujícího zasedání 3. 11. 2026 (OCR): nový starosta Radek Novotný, dosavadní starosta Ladislav Filipi je nově místostarostou.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578266",
+   "nazev": "Koruna",
+   "web": "https://www.obec-koruna.cz",
+   "starosta_2026": "Lukáš Bartášek",
+   "mistostarosta_2026": "Bc. Petra Jordánová, DiS.",
+   "ucetni": "Ivana Bartášková",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obec-koruna.cz"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Usnesení č. 5/2026 z ustavujícího zasedání 5. 11. 2026 (OCR). Místostarostka Petra Jordánová.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "580490",
+   "nazev": "Krasíkov",
+   "web": "https://www.obec-krasikov.cz",
+   "starosta_2026": "Bc. Martin Pavliš",
+   "mistostarosta_2026": "Ing. Jiří Nesporý",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obec-krasikov.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Web uvádí i Petra Jeřábka (starosta 2022). Který údaj je po volbách, nepotvrzeno.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572594",
+   "nazev": "Kukle",
+   "web": "https://obec-kukle.cz",
+   "starosta_2026": "Vladislava Luňáčková",
+   "mistostarosta_2026": "Čeněk Volkov",
+   "ucetni": "Ing. Lenka Nepovímová",
+   "zastupitele_2026": [
+    "Vladislava Luňáčková",
+    "Čeněk Volkov",
+    "Mgr. Hynek Stříteský",
+    "Aleš Kubík",
+    "Helena Volkovová",
+    "Ondřej Bulva",
+    "Pavel Svoboda"
+   ],
+   "zdroj": [
+    "https://obec-kukle.cz/e_download.php?file=/data/uredni_deska/obsah282_1.pdf",
+    "https://obec-kukle.cz/obec/zastupitelstvo/"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Výpis usnesení z ustavujícího zasedání 5. 11. 2026 (usn. 5/2026-7 a 8), neuvolnění. Na webu je u místostarosty v části Zastupitelstvo překlep „Vokov“, správně Volkov. Předseda finančního výboru Stříteský, kontrolního Kubík.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578291",
+   "nazev": "Květná",
+   "web": "https://www.kvetna.cz",
+   "starosta_2026": "Ing. Petr Škvařil",
+   "mistostarosta_2026": "Miroslav Filipi",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.kvetna.cz/media/acfupload/73/Ustavujc_zasedn_Zastupitelstva_obce_Kvtn.pdf"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Usnesení 6/2026 a 7/2026 ze 2. 11. 2026; příjmení starosty potvrzeno stránkou obce.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578274",
+   "nazev": "Křenov",
+   "web": "https://www.obeckrenov.cz",
+   "starosta_2026": "Václav Dvořák",
+   "mistostarosta_2026": "Hana Formánková, DiS.",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obeckrenov.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578304",
+   "nazev": "Lavičné",
+   "web": "https://www.lavicne.cz",
+   "starosta_2026": "Jana Bártová",
+   "mistostarosta_2026": "Eva Loukotová",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.lavicne.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578339",
+   "nazev": "Linhartice",
+   "web": "https://www.linhartice.cz",
+   "starosta_2026": "Marcela Šípová",
+   "mistostarosta_2026": "Lucie Vašáková",
+   "ucetni": "Marie Šnoblová",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.linhartice.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Jinde na webu je místostarostka Lucie Medříková. Ověřit.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578347",
+   "nazev": "Litomyšl",
+   "web": "https://www.litomysl.cz",
+   "starosta_2026": "Daniel Brýdl",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.litomysl.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Jen starosta.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578355",
+   "nazev": "Lubná",
+   "web": "https://www.lubna.cz",
+   "starosta_2026": "Ing. Petr Jiráň",
+   "mistostarosta_2026": "Mgr. Martin Břeň",
+   "ucetni": "Ludmila Melšová",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.lubna.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Přiřazení funkcí odvozeno z pořadí na stránce. Ověřit.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578363",
+   "nazev": "Makov",
+   "web": "https://www.obecmakov.cz",
+   "starosta_2026": "Lukáš Vokoun",
+   "mistostarosta_2026": "Martin Kovář",
+   "ucetni": "Ing. Nikola Romportlová",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecmakov.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578371",
+   "nazev": "Malíkov",
+   "web": "https://www.obecmalikov.cz",
+   "starosta_2026": "Lucie Přikrylová",
+   "mistostarosta_2026": "Jana Kučerová",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecmalikov.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578398",
+   "nazev": "Mikuleč",
+   "web": "https://www.obecmikulec.net",
+   "starosta_2026": "Mgr. Josef Dvořák",
+   "mistostarosta_2026": "Jana Málková",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecmikulec.net"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578401",
+   "nazev": "Mladějov na Moravě",
+   "web": "https://www.mladejovnamorave.cz",
+   "starosta_2026": "Lukáš Marek",
+   "mistostarosta_2026": "Jaroslav Satler",
+   "ucetni": "Marie Zelencová",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.mladejovnamorave.cz/modules/file_storage/download.php?file=ba246ce4%7C304&inline=1"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Ustavující zasedání 5. 11. 2026. Účetní z webu.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578428",
+   "nazev": "Morašice",
+   "web": "https://www.morasice.cz",
+   "starosta_2026": "Pavlína Jarešová",
+   "mistostarosta_2026": "Karel Telecký",
+   "ucetni": "Zuzana Famfulíková, DiS.",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.morasice.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Web označuje Telecký jako místostarostku v jedné z verzí, překlep.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578452",
+   "nazev": "Nedvězí",
+   "web": "https://www.obec-nedvezi.cz",
+   "starosta_2026": "",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [],
+   "jistota": "nenalezeno",
+   "poznamka": "Jména na kontaktní stránce nejsou, jsou jen zápisy a svolání zasedání.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "580694",
+   "nazev": "Němčice",
+   "web": "https://nemcice.uo.cz",
+   "starosta_2026": "Ing. Josef Racek",
+   "mistostarosta_2026": "Ing. Vladimír Pavliš",
+   "ucetni": "Olga Sainerová",
+   "zastupitele_2026": [
+    "Ing. Josef Racek",
+    "Ing. Vladimír Pavliš",
+    "Daniel Šaradin",
+    "Ing. Olga Miklová",
+    "Ing. Jakub Marek",
+    "Josef Karlík",
+    "Vladimír Vrbický",
+    "Martina Jilgová",
+    "Jonáš Voleský"
+   ],
+   "zdroj": [
+    "https://nemcice.uo.cz/file/1795437373-Zapis-ust.-zas.-5..11.2026-.pdf",
+    "https://nemcice.uo.cz/obecni-urad/kontakt/"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Zápis z ustavujícího zasedání 5. 11. 2026, usn. 108 a 109/2026; uvolněný starosta, neuvolněný místostarosta. Účetní z kontaktní stránky.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578479",
+   "nazev": "Oldříš",
+   "web": "https://www.oldris.cz",
+   "starosta_2026": "Jakub Radiměřský",
+   "mistostarosta_2026": "Vlastimil Hejduk",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.oldris.cz"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Usnesení ustavujícího zasedání 4. 11. 2026 (OCR): starostou na 2026–2030 zvolen Jakub Radiměřský. Web ještě uvádí jako starostu Pavla Radiměřského. Zvolena i rada obce (členové např. Václav Hegr, Michal Serafin), podrobnosti v usnesení.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578487",
+   "nazev": "Opatov",
+   "web": "https://www.obecopatov.cz",
+   "starosta_2026": "Ing. Petr Kovář",
+   "mistostarosta_2026": "Jaroslav Petruň",
+   "ucetni": "Miroslava Hromádková",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecopatov.cz"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Zvoleni 30. 10. 2026 na ustavujícím zasedání (potvrzeno ověřením usnesení zastupitelstva obce ze dne 30. 10. 2026, které poskytl uživatel). Údaje z webu obce se shodují.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572721",
+   "nazev": "Opatovec",
+   "web": "https://www.opatovec.cz",
+   "starosta_2026": "Lukáš Kudrna",
+   "mistostarosta_2026": "Martin Smetana",
+   "ucetni": "Michaela Kloudová",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.opatovec.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578550",
+   "nazev": "Pohledy",
+   "web": "https://www.obec-pohledy.cz",
+   "starosta_2026": "Ing. Irena Primasová",
+   "mistostarosta_2026": "Petra Etzlerová",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obec-pohledy.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578576",
+   "nazev": "Polička",
+   "web": "https://www.policka.org",
+   "starosta_2026": "Jaroslav Martinů",
+   "mistostarosta_2026": "Libor Jelínek",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.policka.org"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Libor Jelínek je 2. místostarosta, 1. místostarosta nenalezen. Rada města není zpracována.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578584",
+   "nazev": "Pomezí",
+   "web": "https://www.obecpomezi.cz",
+   "starosta_2026": "Mgr. Tomáš Lopour",
+   "mistostarosta_2026": "Robin Bačovský",
+   "ucetni": "Marta Zerzánková",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecpomezi.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572373",
+   "nazev": "Poříčí u Litomyšle",
+   "web": "https://www.obecporici.cz",
+   "starosta_2026": "František Bartoš",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecporici.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Jen starosta.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578649",
+   "nazev": "Pustá Rybná",
+   "web": "https://www.pustarybna.cz",
+   "starosta_2026": "",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [],
+   "jistota": "nenalezeno",
+   "poznamka": "Jména na webu v čitelné podobě nejsou. Je zde Usnesení ze zasedání 30. 11. 2026 a oznámení o ustavujícím zasedání, jen jako PDF/sken.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578622",
+   "nazev": "Příluka",
+   "web": "https://www.priluka.cz",
+   "starosta_2026": "David Šimek",
+   "mistostarosta_2026": "Petr Chadima",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.priluka.cz/obecni-urad/kontakt-2/"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Kontaktní stránka bez data. Zápis z ustavujícího zasedání na webu nenalezen.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "574333",
+   "nazev": "Radkov",
+   "web": "https://www.radkov-sy.cz",
+   "starosta_2026": "Hana Gottwaldová",
+   "mistostarosta_2026": "Veronika Hrbatová",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.radkov-sy.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Na stránce je i Julie Smolíková, nejspíš zastupitelka. Ověřit.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578673",
+   "nazev": "Rohozná",
+   "web": "https://www.rohozna.cz",
+   "starosta_2026": "Michael Jokeš",
+   "mistostarosta_2026": "Ing. Petr Andrlík",
+   "ucetni": "Jitka Luňáčková",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.rohozna.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "513709",
+   "nazev": "Roubanina",
+   "web": "https://www.roubanina.cz",
+   "starosta_2026": "Petr Dvořáček",
+   "mistostarosta_2026": "Ing. Martin Seidl",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.roubanina.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578681",
+   "nazev": "Rozhraní",
+   "web": "https://www.rozhrani.cz",
+   "starosta_2026": "Zuzana Kašparová, DiS.",
+   "mistostarosta_2026": "Stanislav Bárta",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.rozhrani.cz"
+   ],
+   "jistota": "z webu obce, po volbách potvrzeno (nové zastupitelstvo se již sešlo)",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578690",
+   "nazev": "Rozstání",
+   "web": "https://www.rozstani.com",
+   "starosta_2026": "Radka Kaštánková",
+   "mistostarosta_2026": "Mgr. Bronislav Charvát",
+   "ucetni": "Radka Kaštánková",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.rozstani.com"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578703",
+   "nazev": "Rudná",
+   "web": "https://www.rudnasy.cz",
+   "starosta_2026": "Jana Jachanová",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.rudnasy.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578738",
+   "nazev": "Sebranice",
+   "web": "https://www.sebranice.cz",
+   "starosta_2026": "Filip Tměj",
+   "mistostarosta_2026": "Radka Kučerová",
+   "ucetni": "Božena Kalánková",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.sebranice.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578746",
+   "nazev": "Sedliště",
+   "web": "https://www.sedliste.net",
+   "starosta_2026": "Pavel Novák",
+   "mistostarosta_2026": "Klára Masaříková",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://406897a1fd.clvaw-cdnwnd.com/9fd6e1641bde216d766ab5e43a47da2d/200001417-21d8a21d8c/Zapis_%C4%8D.%2011_ustavujiciho_zasedani_Sedliste_2026.pdf?ph=406897a1fd"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Zápis z ustavujícího zasedání 4. 11. 2026 (tajná volba, 6 hlasů).",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578754",
+   "nazev": "Sklené",
+   "web": "https://www.obec-sklene.cz",
+   "starosta_2026": "Michaela Frolová",
+   "mistostarosta_2026": "Mgr. Jiří Konopáč, DiS.",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obec-sklene.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "580325",
+   "nazev": "Sloupnice",
+   "web": "https://www.sloupnice.cz",
+   "starosta_2026": "Milan Bečička",
+   "mistostarosta_2026": "Ing. Martin Škeřík",
+   "ucetni": "Hana Mikulecká",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.sloupnice.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578801",
+   "nazev": "Stašov",
+   "web": "https://www.obec-stasov.cz",
+   "starosta_2026": "",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [],
+   "jistota": "nenalezeno",
+   "poznamka": "Jen e-mailové adresy funkcí (starosta@, mistostarosta@, ucetni@). Stránka Zastupitelstvo načítá obsah dynamicky.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578819",
+   "nazev": "Strakov",
+   "web": "https://www.strakov.cz",
+   "starosta_2026": "Mgr. Jan Janypka",
+   "mistostarosta_2026": "Mgr. Martin Kokta",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.strakov.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Zápis z roku 2022 uvádí jako místostarostku Radku Kadlecovou, web uvádí Koktu. Ověřit.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578835",
+   "nazev": "Suchá Lhota",
+   "web": "https://www.suchalhota.cz",
+   "starosta_2026": "Bc. Matěj Doležal",
+   "mistostarosta_2026": "Lenka Drahošová",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.suchalhota.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "577731",
+   "nazev": "Svitavy",
+   "web": "https://www.svitavy.cz",
+   "starosta_2026": "Mgr. Bc. David Šimek, MBA",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.svitavy.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Jen starosta z kontaktu městského úřadu. Místostarosty nenalezeni.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578720",
+   "nazev": "Sádek",
+   "web": "https://www.obecsadek.cz",
+   "starosta_2026": "Mgr. Marcela Vomáčka Vraspírová",
+   "mistostarosta_2026": "Ing. Stanislav Červený",
+   "ucetni": "Jana Borovská",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecsadek.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Označení funkcí na stránce nejasné. Ověřit.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578878",
+   "nazev": "Telecí",
+   "web": "https://www.teleci.cz",
+   "starosta_2026": "Ing. Petr Dvořák",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.teleci.cz/"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Jen jméno starosty na úvodní stránce, bez data. Místostarosta a zastupitelstvo nenalezeny.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578886",
+   "nazev": "Trpín",
+   "web": "https://www.trpin.cz",
+   "starosta_2026": "Ing. Josef Štaud",
+   "mistostarosta_2026": "Pavel Břenek",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.trpin.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578894",
+   "nazev": "Trstěnice",
+   "web": "https://www.trstenice.cz",
+   "starosta_2026": "Bc. Roman Kmošek",
+   "mistostarosta_2026": "Petr Sigl",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.trstenice.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572616",
+   "nazev": "Tržek",
+   "web": "https://www.trzek.cz",
+   "starosta_2026": "Iva Daťková",
+   "mistostarosta_2026": "Martin Šplíchal",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.trzek.cz/soubory-dl/usneseni-ustavujici-zasedani-5-11-2026vyv.pdf"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Usnesení ustavujícího zasedání 5. 11. 2026.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578908",
+   "nazev": "Třebařov",
+   "web": "https://www.trebarov.cz",
+   "starosta_2026": "Miroslav Hlubinka",
+   "mistostarosta_2026": "Mgr. Barbora Šrolová, Mgr. Jarmila Navrátilová",
+   "ucetni": "Jitka Sedlářová",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.trebarov.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "582646",
+   "nazev": "Velké Opatovice",
+   "web": "https://www.velkeopatovice.cz",
+   "starosta_2026": "Ing. Kateřina Gerbrichová",
+   "mistostarosta_2026": "Jaroslav Bárta",
+   "ucetni": "Blanka Volgemutová",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.velkeopatovice.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Okres Blansko.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578932",
+   "nazev": "Vendolí",
+   "web": "https://obecvendoli.cz",
+   "starosta_2026": "Vít Břenek",
+   "mistostarosta_2026": "Jiří Pandula",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://obecvendoli.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "581127",
+   "nazev": "Vlčkov",
+   "web": "https://www.vlckov.eu",
+   "starosta_2026": "Klára Černá",
+   "mistostarosta_2026": "Martin Šplíchal",
+   "ucetni": "",
+   "zastupitele_2026": [
+    "Klára Černá",
+    "Martin Šplíchal",
+    "Milan Novák",
+    "Věra Sejkorová Kašparová",
+    "Luboš Rouča",
+    "Ondřej Boštík"
+   ],
+   "zdroj": [
+    "https://www.vlckov.eu/"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Kontakty a zastupitelé z úvodní stránky, bez data; ustavující zasedání nenalezeno. Zkontrolovat.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578975",
+   "nazev": "Vranová Lhota",
+   "web": "https://www.vranovalhota.cz",
+   "starosta_2026": "Marie Vychodilová",
+   "mistostarosta_2026": "Jan Goš",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.vranovalhota.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572292",
+   "nazev": "Vrážné",
+   "web": "https://www.vrazneujevicka.cz",
+   "starosta_2026": "Ing. Jana Hegerová",
+   "mistostarosta_2026": "Jiří Goš",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.vrazneujevicka.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Web uvádí u místostarosty i jméno Michal Křenek, nejspíš starší údaj. Ověřit.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578959",
+   "nazev": "Víska u Jevíčka",
+   "web": "https://www.viskaujevicka.cz",
+   "starosta_2026": "Eva Toulová",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.viskaujevicka.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Jen starostka.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578916",
+   "nazev": "Újezdec",
+   "web": "https://www.obecujezdec.cz",
+   "starosta_2026": "Mgr. Barbora Dostálová",
+   "mistostarosta_2026": "Pavel Černík",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecujezdec.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572624",
+   "nazev": "Útěchov",
+   "web": "https://www.utechov.cz",
+   "starosta_2026": "Ing. Petr Bambušek",
+   "mistostarosta_2026": "Ladislav Šafr",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.utechov.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Další zastupitelé: Lukáš Vágner, Ing. Monika Komárková, Mgr. František Zeman, Ing. Milan Horňák, Jan Šafr.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "577944",
+   "nazev": "Čistá",
+   "web": "https://www.cista.info",
+   "starosta_2026": "Mgr. Petr Dřínovský",
+   "mistostarosta_2026": "Petr Křivka",
+   "ucetni": "Jana Němcová",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.cista.info"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572233",
+   "nazev": "Řídký",
+   "web": "https://www.obecridky.cz",
+   "starosta_2026": "Jan Šafránek",
+   "mistostarosta_2026": "Ing. Pavlína Karpíšková",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecridky.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578860",
+   "nazev": "Študlov",
+   "web": "https://www.studlovsvitavy.cz",
+   "starosta_2026": "Stanislava Ochranová",
+   "mistostarosta_2026": "Veronika Ochranová",
+   "ucetni": "Mgr. Simona Bublová",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.studlovsvitavy.cz"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "",
+   "overeno": "2026-12-14"
+  }
+ ],
+ "nenalezeno": [
+  "Dlouhá Loučka (www.obecdlouhaloucka.cz)",
+  "Kunčina (www.obeckuncina.cz)",
+  "Moravská Třebová (www.mtrebova.cz)",
+  "Rychnov na Moravě (www.rychnovnm.cz)",
+  "Staré Město (www.stare-mesto.eu)",
+  "Hradec nad Svitavou (www.hradecnadsvitavou.cz)",
+  "Radiměř (www.obec-radimer.cz)",
+  "Borová (www.borova.cz)",
+  "Kamenec u Poličky (www.obec-kamenec.cz)",
+  "Pustá Kamenice (www.pustakamenice.cz)",
+  "Široký Důl (sirokydul.cz)",
+  "Budislav (www.obecbudislav.cz)",
+  "Cerekvice nad Loučnou (cerekvice.eu)",
+  "Desná (www.obecdesna.cz)",
+  "Janov (www.janov-sy.cz)",
+  "Nová Sídla (www.novasidla.cz)",
+  "Vidlatá Seč (www.vidlatasec.cz)",
+  "České Heřmanice (www.ceskehermanice.cz)",
+  "Biskupice (www.biskupice.cz)",
+  "Jevíčko (www.jevicko.cz)",
+  "Městečko Trnávka (www.mtrnavka.cz)",
+  "Slatina (www.obec-slatina.cz)",
+  "Vysoká (www.vysoka.net)",
+  "Bystré (www.bystre.cz)",
+  "Březiny (www.breziny.net)",
+  "Gruna (www.gruna.eu)",
+  "Hartmanice (www.hartmanice.net)",
+  "Nová Ves u Jarošova (www.obecnovaves.com)",
+  "Osík (www.osik.cz)",
+  "Svojanov (www.mestyssvojanov.cz)",
+  "Vítějeves (www.vitejeves.eu)",
+  "Želivsko (www.zelivsko.cz)"
+ ]
+}
