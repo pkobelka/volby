@@ -56,7 +56,7 @@ Jistota: ✅ = potvrzeno zápisem z ustavujícího zasedání nebo stránkou s o
 | Nedvězí | – | – | – | 🟡 |
 | Němčice | Ing. Josef Racek | Ing. Vladimír Pavliš | Olga Sainerová | ✅ |
 | Oldříš | Jakub Radiměřský | Vlastimil Hejduk | – | ✅ |
-| Opatov | Ing. Petr Kovář | Jaroslav Petruň | Miroslava Hromádková | 🟡 |
+| Opatov | Ing. Petr Kovář | Jaroslav Petruň | Miroslava Hromádková | ✅ |
 | Opatovec | Lukáš Kudrna | Martin Smetana | Michaela Kloudová | 🟡 |
 | Pohledy | Ing. Irena Primasová | Petra Etzlerová | – | 🟡 |
 | Polička | Jaroslav Martinů | Libor Jelínek | – | 🟡 |
@@ -145,6 +145,7 @@ Jistota: ✅ = potvrzeno zápisem z ustavujícího zasedání nebo stránkou s o
 - **Vrážné**: Web uvádí u místostarosty i jméno Michal Křenek, nejspíš starší údaj. Ověřit.
 - **Víska u Jevíčka**: Jen starostka.
 - **Útěchov**: Další zastupitelé: Lukáš Vágner, Ing. Monika Komárková, Mgr. František Zeman, Ing. Milan Horňák, Jan Šafr.
+- **Opatov**: Zvoleni 30. 10. 2026 (potvrzeno usnesením zastupitelstva obce, ověřil uživatel).
 
 ## Nenalezeno (32 obcí)
 
