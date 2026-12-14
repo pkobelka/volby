@@ -1,0 +1,265 @@
+{
+ "vytvoreno": "2026-12-14",
+ "popis": "Návrh doplnění vedení obcí po volbách 2026. Nepsat do Firebase bez kontroly. Pole odpovídají volby_obce: starosta_2026, mistostarosta_2026, ucetni.",
+ "obce": [
+  {
+   "kod": "572730",
+   "nazev": "Chmelík",
+   "web": "https://www.obecchmelik.cz",
+   "starosta_2026": "František Kunart",
+   "mistostarosta_2026": "Lukáš Vopařil",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecchmelik.cz/soubory-dl/usneseni-zastupitelstva-obce-chmelik-c-.1-2026.pdf"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Usnesení č. 1/2026 ze dne 3. 11. 2026. Obě funkce zůstávají stejné jako před volbami. Složení zastupitelstva na webu nenalezeno.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578118",
+   "nazev": "Chotovice",
+   "web": "https://www.chotovice.info",
+   "starosta_2026": "Bc. et Bc. Michal Sokol",
+   "mistostarosta_2026": "Ing. Václav Tměj",
+   "ucetni": "",
+   "zastupitele_2026": [
+    "Bc. et Bc. Michal Sokol",
+    "Ing. Václav Tměj",
+    "Ing. Pavel Boštík",
+    "Petr Švec",
+    "Jiří Sádecký",
+    "Lenka Tmějová",
+    "Bc. Nikola Sokolová, DiS.",
+    "Bc. Barbora Víchová",
+    "Jan Buben"
+   ],
+   "zdroj": [
+    "https://www.chotovice.info/soubory-deska/zapis-04-11-2026.pdf",
+    "https://www.chotovice.info/obecni-urad/kontakt/"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Zápis ze zasedání 4. 11. 2026 (volí starostou a místostarostou). Seznam zastupitelů ze stránky Kontakt (finanční výbor: Boštík, kontrolní: Švec).",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578169",
+   "nazev": "Jarošov",
+   "web": "https://www.obecjarosov.cz",
+   "starosta_2026": "Martin Olbrich",
+   "mistostarosta_2026": "Jan Lněnička",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecjarosov.cz/soubory/zasedani/ustavujici-zasedani-obecniho-zastupitelstva-3.11.2026.pdf"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Zápis z ustavujícího zasedání 3. 11. 2026, hlasování 6:0:1. Předsedající byl dosavadní starosta Olbrich, takže starosta zůstává. Seznam všech zastupitelů je v PDF, neextrahován.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "589594",
+   "nazev": "Kladky",
+   "web": "https://www.obeckladky.cz",
+   "starosta_2026": "Jiří Křeček",
+   "mistostarosta_2026": "Ing. Josef Hofman",
+   "ucetni": "Daniela Večeřová / Kateřina Navrátilová (účetní, matrikářka)",
+   "zastupitele_2026": [
+    "Jiří Křeček",
+    "Ing. Josef Hofman",
+    "Miroslav Poulíček",
+    "Martin Kubálek",
+    "Ludmila Trundová",
+    "Jitka Serynová",
+    "Jan Kořenovský"
+   ],
+   "zdroj": [
+    "https://www.obeckladky.cz/obecni-urad/zastupitelstvo/"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Stránka Zastupitelstvo, datum aktualizace není vidět. Zápis z ustavujícího zasedání nenalezen. Zkontrolovat, zda jde o stav po volbách. Okres Prostějov.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572594",
+   "nazev": "Kukle",
+   "web": "https://obec-kukle.cz",
+   "starosta_2026": "Vladislava Luňáčková",
+   "mistostarosta_2026": "Čeněk Volkov",
+   "ucetni": "Ing. Lenka Nepovímová",
+   "zastupitele_2026": [
+    "Vladislava Luňáčková",
+    "Čeněk Volkov",
+    "Mgr. Hynek Stříteský",
+    "Aleš Kubík",
+    "Helena Volkovová",
+    "Ondřej Bulva",
+    "Pavel Svoboda"
+   ],
+   "zdroj": [
+    "https://obec-kukle.cz/e_download.php?file=/data/uredni_deska/obsah282_1.pdf",
+    "https://obec-kukle.cz/obec/zastupitelstvo/"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Výpis usnesení z ustavujícího zasedání 5. 11. 2026 (usn. 5/2026-7 a 8), neuvolnění. Na webu je u místostarosty v části Zastupitelstvo překlep „Vokov“, správně Volkov. Předseda finančního výboru Stříteský, kontrolního Kubík.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "580694",
+   "nazev": "Němčice",
+   "web": "https://nemcice.uo.cz",
+   "starosta_2026": "Ing. Josef Racek",
+   "mistostarosta_2026": "Ing. Vladimír Pavliš",
+   "ucetni": "Olga Sainerová",
+   "zastupitele_2026": [
+    "Ing. Josef Racek",
+    "Ing. Vladimír Pavliš",
+    "Daniel Šaradin",
+    "Ing. Olga Miklová",
+    "Ing. Jakub Marek",
+    "Josef Karlík",
+    "Vladimír Vrbický",
+    "Martina Jilgová",
+    "Jonáš Voleský"
+   ],
+   "zdroj": [
+    "https://nemcice.uo.cz/file/1795437373-Zapis-ust.-zas.-5..11.2026-.pdf",
+    "https://nemcice.uo.cz/obecni-urad/kontakt/"
+   ],
+   "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
+   "poznamka": "Zápis z ustavujícího zasedání 5. 11. 2026, usn. 108 a 109/2026; uvolněný starosta, neuvolněný místostarosta. Účetní z kontaktní stránky.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578622",
+   "nazev": "Příluka",
+   "web": "https://www.priluka.cz",
+   "starosta_2026": "David Šimek",
+   "mistostarosta_2026": "Petr Chadima",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.priluka.cz/obecni-urad/kontakt-2/"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Kontaktní stránka bez data. Zápis z ustavujícího zasedání na webu nenalezen.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578681",
+   "nazev": "Rozhraní",
+   "web": "https://www.rozhrani.cz",
+   "starosta_2026": "Zuzana Kašparová, DiS.",
+   "mistostarosta_2026": "Stanislav Bárta",
+   "ucetni": "",
+   "zastupitele_2026": [
+    "Zuzana Kašparová, DiS.",
+    "Stanislav Bárta",
+    "Mgr. Marie Mlejnková",
+    "Jana Havránková",
+    "Martina Jelínková",
+    "Jan Novotný",
+    "Simona Etzlerová",
+    "Jakub Rössner"
+   ],
+   "zdroj": [
+    "https://www.rozhrani.cz/urad/zastupitelstvo-obce/"
+   ],
+   "jistota": "z webu obce, aktuální stav po ustavujícím zasedání 3. 11. 2026",
+   "poznamka": "Stránka uvádí i jednací řád schválený 3. 11. 2026, takže je po volbách. Kontrolní výbor: Mlejnková (předsedkyně), Etzlerová, Rössner. Finanční výbor: Havránková (předsedkyně), Jelínková, Novotný.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578878",
+   "nazev": "Telecí",
+   "web": "https://www.teleci.cz",
+   "starosta_2026": "Ing. Petr Dvořák",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.teleci.cz/"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Jen jméno starosty na úvodní stránce, bez data. Místostarosta a zastupitelstvo nenalezeny.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "581127",
+   "nazev": "Vlčkov",
+   "web": "https://www.vlckov.eu",
+   "starosta_2026": "Klára Černá",
+   "mistostarosta_2026": "Martin Šplíchal",
+   "ucetni": "",
+   "zastupitele_2026": [
+    "Klára Černá",
+    "Martin Šplíchal",
+    "Milan Novák",
+    "Věra Sejkorová Kašparová",
+    "Luboš Rouča",
+    "Ondřej Boštík"
+   ],
+   "zdroj": [
+    "https://www.vlckov.eu/"
+   ],
+   "jistota": "z webu obce, po volbách nepotvrzeno",
+   "poznamka": "Kontakty a zastupitelé z úvodní stránky, bez data; ustavující zasedání nenalezeno. Zkontrolovat.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578126",
+   "nazev": "Chrastavec",
+   "web": "https://www.obecchrastavec.cz",
+   "starosta_2026": "",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "https://www.obecchrastavec.cz/obecni-urad"
+   ],
+   "jistota": "nenalezeno",
+   "poznamka": "Web uvádí jen telefony (starosta 734 489 457, místostarosta 604 490 689, účetní 737 155 926), jména ne.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578649",
+   "nazev": "Pustá Rybná",
+   "web": "https://www.pustarybna.cz",
+   "starosta_2026": "",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [],
+   "jistota": "nenalezeno",
+   "poznamka": "Jména na webu v čitelné podobě nejsou. Je zde Usnesení ze zasedání 30. 11. 2026 a oznámení o ustavujícím zasedání, jen jako PDF/sken.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578452",
+   "nazev": "Nedvězí",
+   "web": "https://www.obec-nedvezi.cz",
+   "starosta_2026": "",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [],
+   "jistota": "nenalezeno",
+   "poznamka": "Jména na kontaktní stránce nejsou, jsou jen zápisy a svolání zasedání.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578801",
+   "nazev": "Stašov",
+   "web": "https://www.obec-stasov.cz",
+   "starosta_2026": "",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [],
+   "jistota": "nenalezeno",
+   "poznamka": "Jen e-mailové adresy funkcí (starosta@, mistostarosta@, ucetni@). Stránka Zastupitelstvo načítá obsah dynamicky.",
+   "overeno": "2026-12-14"
+  }
+ ]
+}
