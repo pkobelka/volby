@@ -14,7 +14,7 @@
     "https://www.banin.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -29,7 +29,7 @@
     "https://obecbenatky.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -44,7 +44,23 @@
     "https://www.bezdeci-unerazka.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572519",
+   "nazev": "Biskupice",
+   "web": "https://www.biskupice.cz",
+   "starosta_2026": "Dalibor Šebek",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
    "overeno": "2026-12-14"
   },
   {
@@ -69,12 +85,20 @@
    "starosta_2026": "Jan Vaňous",
    "mistostarosta_2026": "Martin Čejka",
    "ucetni": "",
-   "zastupitele_2026": [],
+   "zastupitele_2026": [
+    "Jan Vaňous",
+    "Martin Čejka",
+    "Jaromír Gregor",
+    "Žaneta Nápravníková",
+    "Ivana Trpkošová",
+    "Petr Vilček",
+    "Irena Vilčková"
+   ],
    "zdroj": [
     "https://www.bohunovice.net/sites/default/files/2026-11/20261104-zapis-ustavujici-zasedani.pdf"
    ],
    "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
-   "poznamka": "Zápis 4. 11. 2026. Nový starosta (dosavadní starosta byl Jaromír Gregor).",
+   "poznamka": "Zápis z ustavujícího zasedání 4. 11. 2026 a stránka „Zastupitelstvo obce pro období 2026–2030“ potvrzují starostu Jana Vaňouse a místostarostu Martina Čejku. Dosavadní starosta Jaromír Gregor zůstal zastupitelem. Seznam Kontakty_IM uvádí starého starostu, je tedy v této obci zastaralý.",
    "overeno": "2026-12-14"
   },
   {
@@ -89,7 +113,7 @@
     "https://www.borusov.cz/popis-uradu"
    ],
    "jistota": "z webu obce, po volbách potvrzeno (uvedeno období 2026–2030)",
-   "poznamka": "Stránka „Zastupitelstvo 2026–2030“. Účetní z kontaktů (nejisté přiřazení).",
+   "poznamka": "Stránka „Zastupitelstvo 2026–2030“. Účetní z kontaktů (nejisté přiřazení). Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -104,7 +128,23 @@
     "https://obec.brnenec.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "577910",
+   "nazev": "Budislav",
+   "web": "https://www.obecbudislav.cz",
+   "starosta_2026": "Luboš Šplíchal",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
    "overeno": "2026-12-14"
   },
   {
@@ -119,7 +159,7 @@
     "https://www.obec-bela.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -134,7 +174,7 @@
     "https://www.belaujev.net"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -164,7 +204,7 @@
     "https://www.brezinky.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "Na stránce je i Žaneta Haderová jako místostarostka, ověřit.",
+   "poznamka": "Na stránce je i Žaneta Haderová jako místostarostka, ověřit. Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -269,6 +309,38 @@
    "overeno": "2026-12-14"
   },
   {
+   "kod": "572357",
+   "nazev": "Desná",
+   "web": "https://www.obecdesna.cz",
+   "starosta_2026": "Mgr. Věra Rosypalová",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "577987",
+   "nazev": "Dlouhá Loučka",
+   "web": "https://www.obecdlouhaloucka.cz",
+   "starosta_2026": "Mgr. Bc. Libor Cach",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
+   "overeno": "2026-12-14"
+  },
+  {
    "kod": "577995",
    "nazev": "Dolní Újezd",
    "web": "https://www.dolniujezd.cz",
@@ -280,7 +352,7 @@
     "https://www.dolniujezd.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "Stránka je nadepsána „Nové zastupitelstvo obce“, pravděpodobně po volbách. Ověřit.",
+   "poznamka": "Stránka je nadepsána „Nové zastupitelstvo obce“, pravděpodobně po volbách. Ověřit. Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -325,7 +397,7 @@
     "https://hartinkov.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -355,7 +427,39 @@
     "https://www.horniujezd.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572691",
+   "nazev": "Hradec nad Svitavou",
+   "web": "https://www.hradecnadsvitavou.cz",
+   "starosta_2026": "Kamil Pavliš",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578134",
+   "nazev": "Janov",
+   "web": "https://www.janov-sy.cz",
+   "starosta_2026": "Luboš Jiskra",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
    "overeno": "2026-12-14"
   },
   {
@@ -370,7 +474,7 @@
     "https://www.obecjanuvky.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -385,7 +489,7 @@
     "https://www.jaromerice.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "Jen starostka z podpisu.",
+   "poznamka": "Jen starostka z podpisu. Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -430,7 +534,39 @@
     "https://www.jedlova.com"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578193",
+   "nazev": "Jevíčko",
+   "web": "https://www.jevicko.cz",
+   "starosta_2026": "Mgr. Miroslav Šafář",
+   "mistostarosta_2026": "Ing. Aneta Pávková",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578207",
+   "nazev": "Kamenec u Poličky",
+   "web": "https://www.obec-kamenec.cz",
+   "starosta_2026": "Petr Šváb",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
    "overeno": "2026-12-14"
   },
   {
@@ -508,12 +644,22 @@
    "starosta_2026": "Radek Novotný",
    "mistostarosta_2026": "Ladislav Filipi",
    "ucetni": "Bc. Ludmila Uhliariková",
-   "zastupitele_2026": [],
+   "zastupitele_2026": [
+    "Radek Novotný",
+    "Mgr. Ladislav Filipi",
+    "Marie Cacková, DiS.",
+    "Tomáš Cacek",
+    "Mgr. Veronika Jílková",
+    "Roman Lipenský",
+    "Kateřina Navrátilová",
+    "Miroslav Přívětivý",
+    "Justin Soukal"
+   ],
    "zdroj": [
     "https://obeckorouhev.cz/formular/zapis-z-ustavujiciho-zastupitelstva-3-11-2026.pdf"
    ],
    "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
-   "poznamka": "Zápis z ustavujícího zasedání 3. 11. 2026 (OCR): nový starosta Radek Novotný, dosavadní starosta Ladislav Filipi je nově místostarostou.",
+   "poznamka": "Zápis z ustavujícího zasedání 3. 11. 2026 (OCR) a stránka Zastupitelstvo obce potvrzují: starosta Radek Novotný, místostarosta Mgr. Ladislav Filipi (dosavadní starosta). Seznam Kontakty_IM uvádí ještě starého starostu Filipiho, je tedy v této obci zastaralý. Finanční výbor: předsedkyně Marie Cacková, DiS.",
    "overeno": "2026-12-14"
   },
   {
@@ -571,6 +717,22 @@
    "overeno": "2026-12-14"
   },
   {
+   "kod": "578282",
+   "nazev": "Kunčina",
+   "web": "https://www.obeckuncina.cz",
+   "starosta_2026": "Bc. Miroslav Kubín",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
+   "overeno": "2026-12-14"
+  },
+  {
    "kod": "578291",
    "nazev": "Květná",
    "web": "https://www.kvetna.cz",
@@ -597,7 +759,7 @@
     "https://www.obeckrenov.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -612,7 +774,7 @@
     "https://www.lavicne.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -627,7 +789,7 @@
     "https://www.linhartice.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "Jinde na webu je místostarostka Lucie Medříková. Ověřit.",
+   "poznamka": "Jinde na webu je místostarostka Lucie Medříková. Ověřit. Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -657,7 +819,7 @@
     "https://www.lubna.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "Přiřazení funkcí odvozeno z pořadí na stránce. Ověřit.",
+   "poznamka": "Přiřazení funkcí odvozeno z pořadí na stránce. Ověřit. Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -687,7 +849,7 @@
     "https://www.obecmalikov.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -702,7 +864,7 @@
     "https://www.obecmikulec.net"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -721,6 +883,22 @@
    "overeno": "2026-12-14"
   },
   {
+   "kod": "578444",
+   "nazev": "Moravská Třebová",
+   "web": "https://www.mtrebova.cz",
+   "starosta_2026": "Mgr. Václav Dokoupil",
+   "mistostarosta_2026": "Ing. Pavel Charvát, Bc. Jaroslav Hanák",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
+   "overeno": "2026-12-14"
+  },
+  {
    "kod": "578428",
    "nazev": "Morašice",
    "web": "https://www.morasice.cz",
@@ -732,7 +910,23 @@
     "https://www.morasice.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "Web označuje Telecký jako místostarostku v jedné z verzí, překlep.",
+   "poznamka": "Web označuje Telecký jako místostarostku v jedné z verzí, překlep. Starosta se shoduje se seznamem Kontakty_IM.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578380",
+   "nazev": "Městečko Trnávka",
+   "web": "https://www.mtrnavka.cz",
+   "starosta_2026": "Jana Sablíková, DiS.",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
    "overeno": "2026-12-14"
   },
   {
@@ -746,6 +940,22 @@
    "zdroj": [],
    "jistota": "nenalezeno",
    "poznamka": "Jména na kontaktní stránce nejsou, jsou jen zápisy a svolání zasedání.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "572608",
+   "nazev": "Nová Sídla",
+   "web": "https://www.novasidla.cz",
+   "starosta_2026": "Josef Vít",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
    "overeno": "2026-12-14"
   },
   {
@@ -816,7 +1026,7 @@
     "https://www.opatovec.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -831,7 +1041,7 @@
     "https://www.obec-pohledy.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -846,7 +1056,7 @@
     "https://www.policka.org"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "Libor Jelínek je 2. místostarosta, 1. místostarosta nenalezen. Rada města není zpracována.",
+   "poznamka": "Libor Jelínek je 2. místostarosta, 1. místostarosta nenalezen. Rada města není zpracována. Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -861,7 +1071,7 @@
     "https://www.obecpomezi.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -877,6 +1087,22 @@
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
    "poznamka": "Jen starosta.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578631",
+   "nazev": "Pustá Kamenice",
+   "web": "https://www.pustakamenice.cz",
+   "starosta_2026": "Jaroslav Sklenář",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
    "overeno": "2026-12-14"
   },
   {
@@ -908,6 +1134,22 @@
    "overeno": "2026-12-14"
   },
   {
+   "kod": "578657",
+   "nazev": "Radiměř",
+   "web": "https://www.obec-radimer.cz",
+   "starosta_2026": "Roman Satrapa",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
+   "overeno": "2026-12-14"
+  },
+  {
    "kod": "574333",
    "nazev": "Radkov",
    "web": "https://www.radkov-sy.cz",
@@ -919,7 +1161,7 @@
     "https://www.radkov-sy.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "Na stránce je i Julie Smolíková, nejspíš zastupitelka. Ověřit.",
+   "poznamka": "Na stránce je i Julie Smolíková, nejspíš zastupitelka. Ověřit. Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -949,7 +1191,7 @@
     "https://www.roubanina.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -979,22 +1221,44 @@
     "https://www.rozstani.com"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
    "kod": "578703",
    "nazev": "Rudná",
    "web": "https://www.rudnasy.cz",
-   "starosta_2026": "Jana Jachanová",
+   "starosta_2026": "Vladimír Žváček",
+   "mistostarosta_2026": "Jana Jachanová",
+   "ucetni": "",
+   "zastupitele_2026": [
+    "Vladimír Žváček",
+    "Jana Jachanová",
+    "Petr Mach",
+    "Metoděj Pařízek",
+    "Jan Supper"
+   ],
+   "zdroj": [
+    "https://rudnasy.cz/zastupitelstvo/"
+   ],
+   "jistota": "potvrzeno správcem (web obce + seznam Kontakty_IM)",
+   "poznamka": "Opraveno: na stránce Zastupitelstvo je starosta Vladimír Žváček a místostarosta Jana Jachanová (dřívější automatické čtení je zaměnilo). Shoduje se se seznamem Kontakty_IM; ověřil správce podle webu obce.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578711",
+   "nazev": "Rychnov na Moravě",
+   "web": "https://www.rychnovnm.cz",
+   "starosta_2026": "Miroslav Sekanina",
    "mistostarosta_2026": "",
    "ucetni": "",
    "zastupitele_2026": [],
    "zdroj": [
-    "https://www.rudnasy.cz"
+    "Kontakty_IM.xlsx"
    ],
-   "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
    "overeno": "2026-12-14"
   },
   {
@@ -1009,7 +1273,7 @@
     "https://www.sebranice.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -1039,7 +1303,23 @@
     "https://www.obec-sklene.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578762",
+   "nazev": "Slatina",
+   "web": "https://www.obec-slatina.cz",
+   "starosta_2026": "Michal Kaderka",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
    "overeno": "2026-12-14"
   },
   {
@@ -1055,6 +1335,22 @@
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
    "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578789",
+   "nazev": "Staré Město",
+   "web": "https://www.stare-mesto.eu",
+   "starosta_2026": "Jaromír Špaček",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
    "overeno": "2026-12-14"
   },
   {
@@ -1082,7 +1378,7 @@
     "https://www.strakov.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "Zápis z roku 2022 uvádí jako místostarostku Radku Kadlecovou, web uvádí Koktu. Ověřit.",
+   "poznamka": "Zápis z roku 2022 uvádí jako místostarostku Radku Kadlecovou, web uvádí Koktu. Ověřit. Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -1097,7 +1393,7 @@
     "https://www.suchalhota.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -1127,7 +1423,7 @@
     "https://www.obecsadek.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "Označení funkcí na stránce nejasné. Ověřit.",
+   "poznamka": "Označení funkcí na stránce nejasné. Ověřit. Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -1157,7 +1453,7 @@
     "https://www.trpin.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -1172,7 +1468,7 @@
     "https://www.trstenice.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -1202,7 +1498,7 @@
     "https://www.trebarov.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -1233,6 +1529,22 @@
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
    "poznamka": "",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578941",
+   "nazev": "Vidlatá Seč",
+   "web": "https://www.vidlatasec.cz",
+   "starosta_2026": "Jaroslav Renza",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
    "overeno": "2026-12-14"
   },
   {
@@ -1269,7 +1581,7 @@
     "https://www.vranovalhota.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -1284,7 +1596,23 @@
     "https://www.vrazneujevicka.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "Web uvádí u místostarosty i jméno Michal Křenek, nejspíš starší údaj. Ověřit.",
+   "poznamka": "Web uvádí u místostarosty i jméno Michal Křenek, nejspíš starší údaj. Ověřit. Starosta se shoduje se seznamem Kontakty_IM.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578991",
+   "nazev": "Vysoká",
+   "web": "https://www.vysoka.net",
+   "starosta_2026": "Milan Křeček",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
    "overeno": "2026-12-14"
   },
   {
@@ -1299,7 +1627,7 @@
     "https://www.viskaujevicka.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "Jen starostka.",
+   "poznamka": "Jen starostka. Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -1329,7 +1657,7 @@
     "https://www.utechov.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "Další zastupitelé: Lukáš Vágner, Ing. Monika Komárková, Mgr. František Zeman, Ing. Milan Horňák, Jan Šafr.",
+   "poznamka": "Další zastupitelé: Lukáš Vágner, Ing. Monika Komárková, Mgr. František Zeman, Ing. Milan Horňák, Jan Šafr. Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   },
   {
@@ -1359,7 +1687,23 @@
     "https://www.obecridky.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
+   "overeno": "2026-12-14"
+  },
+  {
+   "kod": "578851",
+   "nazev": "Široký Důl",
+   "web": "https://sirokydul.cz",
+   "starosta_2026": "Pavel Krejsa",
+   "mistostarosta_2026": "",
+   "ucetni": "",
+   "zastupitele_2026": [],
+   "zdroj": [
+    "Kontakty_IM.xlsx"
+   ],
+   "zdroj_text": "seznam Kontakty_IM (správce)",
+   "jistota": "ze seznamu správce Kontakty_IM (má být aktuální)",
+   "poznamka": "Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.",
    "overeno": "2026-12-14"
   },
   {
@@ -1374,34 +1718,14 @@
     "https://www.studlovsvitavy.cz"
    ],
    "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "",
+   "poznamka": "Starosta se shoduje se seznamem Kontakty_IM.",
    "overeno": "2026-12-14"
   }
  ],
  "nenalezeno": [
-  "Dlouhá Loučka (www.obecdlouhaloucka.cz)",
-  "Kunčina (www.obeckuncina.cz)",
-  "Moravská Třebová (www.mtrebova.cz)",
-  "Rychnov na Moravě (www.rychnovnm.cz)",
-  "Staré Město (www.stare-mesto.eu)",
-  "Hradec nad Svitavou (www.hradecnadsvitavou.cz)",
-  "Radiměř (www.obec-radimer.cz)",
   "Borová (www.borova.cz)",
-  "Kamenec u Poličky (www.obec-kamenec.cz)",
-  "Pustá Kamenice (www.pustakamenice.cz)",
-  "Široký Důl (sirokydul.cz)",
-  "Budislav (www.obecbudislav.cz)",
   "Cerekvice nad Loučnou (cerekvice.eu)",
-  "Desná (www.obecdesna.cz)",
-  "Janov (www.janov-sy.cz)",
-  "Nová Sídla (www.novasidla.cz)",
-  "Vidlatá Seč (www.vidlatasec.cz)",
   "České Heřmanice (www.ceskehermanice.cz)",
-  "Biskupice (www.biskupice.cz)",
-  "Jevíčko (www.jevicko.cz)",
-  "Městečko Trnávka (www.mtrnavka.cz)",
-  "Slatina (www.obec-slatina.cz)",
-  "Vysoká (www.vysoka.net)",
   "Bystré (www.bystre.cz)",
   "Březiny (www.breziny.net)",
   "Gruna (www.gruna.eu)",
