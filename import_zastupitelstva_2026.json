@@ -85,12 +85,20 @@
    "starosta_2026": "Jan Vaňous",
    "mistostarosta_2026": "Martin Čejka",
    "ucetni": "",
-   "zastupitele_2026": [],
+   "zastupitele_2026": [
+    "Jan Vaňous",
+    "Martin Čejka",
+    "Jaromír Gregor",
+    "Žaneta Nápravníková",
+    "Ivana Trpkošová",
+    "Petr Vilček",
+    "Irena Vilčková"
+   ],
    "zdroj": [
     "https://www.bohunovice.net/sites/default/files/2026-11/20261104-zapis-ustavujici-zasedani.pdf"
    ],
    "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
-   "poznamka": "Zápis 4. 11. 2026. Nový starosta (dosavadní starosta byl Jaromír Gregor). Seznam Kontakty_IM uvádí starostu: Gregor Jaromír.",
+   "poznamka": "Zápis z ustavujícího zasedání 4. 11. 2026 a stránka „Zastupitelstvo obce pro období 2026–2030“ potvrzují starostu Jana Vaňouse a místostarostu Martina Čejku. Dosavadní starosta Jaromír Gregor zůstal zastupitelem. Seznam Kontakty_IM uvádí starého starostu, je tedy v této obci zastaralý.",
    "overeno": "2026-12-14"
   },
   {
@@ -636,12 +644,22 @@
    "starosta_2026": "Radek Novotný",
    "mistostarosta_2026": "Ladislav Filipi",
    "ucetni": "Bc. Ludmila Uhliariková",
-   "zastupitele_2026": [],
+   "zastupitele_2026": [
+    "Radek Novotný",
+    "Mgr. Ladislav Filipi",
+    "Marie Cacková, DiS.",
+    "Tomáš Cacek",
+    "Mgr. Veronika Jílková",
+    "Roman Lipenský",
+    "Kateřina Navrátilová",
+    "Miroslav Přívětivý",
+    "Justin Soukal"
+   ],
    "zdroj": [
     "https://obeckorouhev.cz/formular/zapis-z-ustavujiciho-zastupitelstva-3-11-2026.pdf"
    ],
    "jistota": "potvrzeno zápisem/usnesením z ustavujícího zasedání 2026",
-   "poznamka": "Zápis z ustavujícího zasedání 3. 11. 2026 (OCR): nový starosta Radek Novotný, dosavadní starosta Ladislav Filipi je nově místostarostou. Seznam Kontakty_IM uvádí starostu: Filipi Ladislav, Mgr..",
+   "poznamka": "Zápis z ustavujícího zasedání 3. 11. 2026 (OCR) a stránka Zastupitelstvo obce potvrzují: starosta Radek Novotný, místostarosta Mgr. Ladislav Filipi (dosavadní starosta). Seznam Kontakty_IM uvádí ještě starého starostu Filipiho, je tedy v této obci zastaralý. Finanční výbor: předsedkyně Marie Cacková, DiS.",
    "overeno": "2026-12-14"
   },
   {
@@ -1210,15 +1228,21 @@
    "kod": "578703",
    "nazev": "Rudná",
    "web": "https://www.rudnasy.cz",
-   "starosta_2026": "Jana Jachanová",
-   "mistostarosta_2026": "",
+   "starosta_2026": "Vladimír Žváček",
+   "mistostarosta_2026": "Jana Jachanová",
    "ucetni": "",
-   "zastupitele_2026": [],
-   "zdroj": [
-    "https://www.rudnasy.cz"
+   "zastupitele_2026": [
+    "Vladimír Žváček",
+    "Jana Jachanová",
+    "Petr Mach",
+    "Metoděj Pařízek",
+    "Jan Supper"
    ],
-   "jistota": "z webu obce, po volbách nepotvrzeno",
-   "poznamka": "Seznam Kontakty_IM uvádí starostu: Žváček Vladimír.",
+   "zdroj": [
+    "https://rudnasy.cz/zastupitelstvo/"
+   ],
+   "jistota": "potvrzeno správcem (web obce + seznam Kontakty_IM)",
+   "poznamka": "Opraveno: na stránce Zastupitelstvo je starosta Vladimír Žváček a místostarosta Jana Jachanová (dřívější automatické čtení je zaměnilo). Shoduje se se seznamem Kontakty_IM; ověřil správce podle webu obce.",
    "overeno": "2026-12-14"
   },
   {

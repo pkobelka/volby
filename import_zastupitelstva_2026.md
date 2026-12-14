@@ -46,7 +46,7 @@ Jistota: ✅ = potvrzeno zápisem z ustavujícího zasedání nebo stránkou s o
 | Karle | Petr Nevrkla | Bc. Jonáš Ingr | – | ✅ |
 | Kladky | Jiří Křeček | Ing. Josef Hofman | Daniela Večeřová / Kateřina Navrátilová (účetní, matrikářka) | 🟡 |
 | Koclířov | Jiří Tesař | Martin Večerek | – | 🟡 |
-| Korouhev | Radek Novotný | Ladislav Filipi | Bc. Ludmila Uhliariková | ✅ |
+| Korouhev | Radek Novotný | Ladislav Filipi 
 | Koruna | Lukáš Bartášek | Bc. Petra Jordánová, DiS. | Ivana Bartášková | ✅ |
 | Krasíkov | Bc. Martin Pavliš | Ing. Jiří Nesporý | – | 🟡 |
 | Kukle | Vladislava Luňáčková | Čeněk Volkov | Ing. Lenka Nepovímová | ✅ |
@@ -83,7 +83,7 @@ Jistota: ✅ = potvrzeno zápisem z ustavujícího zasedání nebo stránkou s o
 | Roubanina | Petr Dvořáček | Ing. Martin Seidl | – | 🟡 |
 | Rozhraní | Zuzana Kašparová, DiS. | Stanislav Bárta | – | ✅ |
 | Rozstání | Radka Kaštánková | Mgr. Bronislav Charvát | Radka Kaštánková | 🟡 |
-| Rudná | Jana Jachanová | – | – | 🟡 |
+| Rudná | Vladimír Žváček | Jana Jachanová | – | ✅ |
 | Rychnov na Moravě | Miroslav Sekanina | – | – | 📒 |
 | Sebranice | Filip Tměj | Radka Kučerová | Božena Kalánková | 🟡 |
 | Sedliště | Pavel Novák | Klára Masaříková | – | ✅ |
@@ -122,7 +122,7 @@ Jistota: ✅ = potvrzeno zápisem z ustavujícího zasedání nebo stránkou s o
 - **Benátky**: Starosta se shoduje se seznamem Kontakty_IM.
 - **Bezděčí u Trnávky**: Starosta se shoduje se seznamem Kontakty_IM.
 - **Biskupice**: Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.
-- **Bohuňovice**: Zápis 4. 11. 2026. Nový starosta (dosavadní starosta byl Jaromír Gregor). Seznam Kontakty_IM uvádí starostu: Gregor Jaromír.
+- **Bohuňovice**: Zápis z ustavujícího zasedání 4. 11. 2026 a stránka „Zastupitelstvo obce pro období 2026–2030“ potvrzují starostu Jana Vaňouse a místostarostu Martina Čejku. Dosavadní starosta Jaromír Gregor zůstal zastupitelem. Seznam Kontakty_IM uvádí starého starostu, je tedy v této obci zastaralý.
 - **Borušov**: Stránka „Zastupitelstvo 2026–2030“. Účetní z kontaktů (nejisté přiřazení). Starosta se shoduje se seznamem Kontakty_IM.
 - **Brněnec**: Starosta se shoduje se seznamem Kontakty_IM.
 - **Budislav**: Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.
@@ -153,7 +153,7 @@ Jistota: ✅ = potvrzeno zápisem z ustavujícího zasedání nebo stránkou s o
 - **Kamenec u Poličky**: Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.
 - **Karle**: Stránka „Zastupitelstvo obce Karle pro volební období 2026–2030“.
 - **Kladky**: Stránka Zastupitelstvo, datum aktualizace není vidět. Zápis z ustavujícího zasedání nenalezen. Zkontrolovat, zda jde o stav po volbách. Okres Prostějov.
-- **Korouhev**: Zápis z ustavujícího zasedání 3. 11. 2026 (OCR): nový starosta Radek Novotný, dosavadní starosta Ladislav Filipi je nově místostarostou. Seznam Kontakty_IM uvádí starostu: Filipi Ladislav, Mgr..
+- **Korouhev**: Zápis z ustavujícího zasedání 3. 11. 2026 (OCR) a stránka Zastupitelstvo obce potvrzují: starosta Radek Novotný, místostarosta Mgr. Ladislav Filipi (dosavadní starosta). Seznam Kontakty_IM uvádí ještě starého starostu Filipiho, je tedy v této obci zastaralý. Finanční výbor: předsedkyně Marie Cacková, DiS.
 - **Koruna**: Usnesení č. 5/2026 z ustavujícího zasedání 5. 11. 2026 (OCR). Místostarostka Petra Jordánová.
 - **Krasíkov**: Web uvádí i Petra Jeřábka (starosta 2022). Který údaj je po volbách, nepotvrzeno.
 - **Kukle**: Výpis usnesení z ustavujícího zasedání 5. 11. 2026 (usn. 5/2026-7 a 8), neuvolnění. Na webu je u místostarosty v části Zastupitelstvo překlep „Vokov“, správně Volkov. Předseda finančního výboru Stříteský, kontrolního Kubík.
@@ -187,7 +187,7 @@ Jistota: ✅ = potvrzeno zápisem z ustavujícího zasedání nebo stránkou s o
 - **Radkov**: Na stránce je i Julie Smolíková, nejspíš zastupitelka. Ověřit. Starosta se shoduje se seznamem Kontakty_IM.
 - **Roubanina**: Starosta se shoduje se seznamem Kontakty_IM.
 - **Rozstání**: Starosta se shoduje se seznamem Kontakty_IM.
-- **Rudná**: Seznam Kontakty_IM uvádí starostu: Žváček Vladimír.
+- **Rudná**: Opraveno: na stránce Zastupitelstvo je starosta Vladimír Žváček a místostarosta Jana Jachanová (dřívější automatické čtení je zaměnilo). Shoduje se se seznamem Kontakty_IM; ověřil správce podle webu obce.
 - **Rychnov na Moravě**: Jen ze souboru Kontakty_IM (stav po volbách podle správce); na webu obce nenalezeno.
 - **Sebranice**: Starosta se shoduje se seznamem Kontakty_IM.
 - **Sedliště**: Zápis z ustavujícího zasedání 4. 11. 2026 (tajná volba, 6 hlasů).
